@@ -1,5 +1,11 @@
 [
   {
+    "draw_date": "2026-12-05T00:00:00.000",
+    "winning_numbers": "03 08 36 38 44 07",
+    "multiplier": "2",
+    "double_play_winning_numbers": "05 14 31 33 50 24"
+  },
+  {
     "draw_date": "2026-12-02T00:00:00.000",
     "winning_numbers": "01 28 34 39 44 16",
     "multiplier": "4",
@@ -571,11 +577,6 @@
   {
     "draw_date": "2026-04-18T00:00:00.000",
     "winning_numbers": "24 25 39 46 61 01",
-    "multiplier": "5"
-  },
-  {
-    "draw_date": "2026-04-15T00:00:00.000",
-    "winning_numbers": "13 21 27 43 45 26",
     "multiplier": "5"
   }
 ]
