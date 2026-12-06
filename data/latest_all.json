@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:10:28.339Z",
+  "updated_at": "2026-12-06T03:46:02.007Z",
   "games": [
     {
       "id": "mega_millions",
@@ -70,7 +70,7 @@
         "50"
       ],
       "extra": null,
-      "jackpot": "$2.3 Million"
+      "jackpot": "$2.4 Million"
     },
     {
       "id": "pick_10",
