@@ -1,5 +1,12 @@
 [
   {
+    "draw_date": "2026-12-07T00:00:00.000",
+    "midday_daily": "609",
+    "evening_daily": "469",
+    "midday_win_4": "607",
+    "evening_win_4": "5356"
+  },
+  {
     "draw_date": "2026-12-06T00:00:00.000",
     "midday_daily": "337",
     "evening_daily": "555",
@@ -701,12 +708,5 @@
     "evening_daily": "096",
     "midday_win_4": "8239",
     "evening_win_4": "2245"
-  },
-  {
-    "draw_date": "2026-08-29T00:00:00.000",
-    "midday_daily": "659",
-    "evening_daily": "842",
-    "midday_win_4": "3597",
-    "evening_win_4": "6239"
   }
 ]
