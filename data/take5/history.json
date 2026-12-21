@@ -1,5 +1,10 @@
 [
   {
+    "draw_date": "2026-12-20T00:00:00.000",
+    "evening_winning_numbers": "02 16 17 19 30",
+    "midday_winning_numbers": "04 20 25 33 34"
+  },
+  {
     "draw_date": "2026-12-19T00:00:00.000",
     "evening_winning_numbers": "02 06 15 20 22",
     "midday_winning_numbers": "01 03 12 14 24"
@@ -493,10 +498,5 @@
     "draw_date": "2026-09-12T00:00:00.000",
     "evening_winning_numbers": "04 05 07 10 33",
     "midday_winning_numbers": "08 16 18 23 39"
-  },
-  {
-    "draw_date": "2026-09-11T00:00:00.000",
-    "evening_winning_numbers": "11 14 15 21 38",
-    "midday_winning_numbers": "02 22 25 32 38"
   }
 ]
