@@ -2,31 +2,49 @@ name: Atualizador Lotolab EUA
 
 on:
   schedule:
-    - cron: '0 11,23 * * *' # Roda duas vezes ao dia
-  workflow_dispatch:      # Botão mágico para você rodar manualmente quando quiser
+    # Horários em UTC, logo depois dos sorteios:
+    #  18:20 e 19:50 (tarde, costa leste) · 21:20 (tarde, Califórnia)
+    #  02:20, 03:20, 04:35 e 06:10 (noite) · 13:20 (o data.ny.gov publica de manhã)
+    - cron: '20 18 * * *'
+    - cron: '50 19 * * *'
+    - cron: '20 21 * * *'
+    - cron: '20 2,3 * * *'
+    - cron: '35 4 * * *'
+    - cron: '10 6 * * *'
+    - cron: '20 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados
+  cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  atualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-    
-      - name: 📥 Baixando o Código
-        uses: actions/checkout@v4  # <-- Mudou para v4
-
-      - name: ⚙️ Preparando o Node.js
-        uses: actions/setup-node@v4 # <-- Mudou para v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: '22'       # <-- Mudou para 22
-      - name: 📦 Instalando Pacotes
-        run: npm install
+          node-version: '22'
 
-      - name: 🚀 Extraindo Loterias e Jackpots
+      - name: 🧪 Testes do motor
+        run: npm test
+
+      - name: 🚀 Buscando sorteios e prêmios
         run: npm start
 
-      - name: 💾 Salvando JSONs no Repositório
+      - name: 💾 Salvando no repositório
         run: |
-          git config --local user.email "motor@lotolab.com"
-          git config --local user.name "LotolabWorker"
+          git config user.email "motor@lotolab.com"
+          git config user.name "LotolabWorker"
           git add data/
-          git commit -m "🔥 Auto-Update: Resultados e Jackpots atualizados" || echo "Nada de novo para salvar"
+          git commit -m "🔥 Auto-Update: Resultados e Jackpots atualizados" || echo "Nada de novo"
+          git pull --rebase --autostash
           git push
+
+      - name: 🩺 Saúde das fontes
+        run: npm run saude
