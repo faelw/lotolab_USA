@@ -66,5 +66,21 @@ assert.deepStrictEqual(m.resumo(jogo('powerball'), y), { date: '2026-12-23T00:00
 assert.strictEqual(m.resumo(jogo('millionaire_for_life'), [{ draw_date: '2026-12-23T00:00:00.000', winning_numbers: '04 08 36 38 58', mill_ball: '1' }]).extra, '01');
 assert.strictEqual(m.juntarNY(jogo('take5'), [{ draw_date: '2026-12-24T00:00:00.000', midday_winning_numbers: '02 07 13 18 20' }], []).length, 1);
 
+// Zero à esquerda cortado pela fonte (caso real de 23/12/2026: 0-4-5-9)
+const z = m.juntarNY(jogo('win_4'), [{ draw_date: '2026-12-23T00:00:00.000', midday_win_4: '7298', evening_win_4: '459' }], []);
+assert.strictEqual(z[0].evening_win_4, '0459');
+assert.strictEqual(m.juntarNY(jogo('numbers'), [{ draw_date: '2026-12-11T00:00:00.000', midday_daily: '7' }], [])[0].midday_daily, '007');
+
+// Histórico completo
+const conv = (id, d) => m.linhasNY(jogo(id), d).map((l) => ok(id, l)).filter(Boolean);
+assert.deepStrictEqual(conv('powerball', [{ draw_date: '2026-12-23T00:00:00.000', winning_numbers: '31 41 46 55 64 19' }, { draw_date: '2015-10-03T00:00:00.000', winning_numbers: '06 26 33 44 46 04' }]),
+  [{ date: '2026-12-23', numbers: ['31', '41', '46', '55', '64'], extra: '19' }], 'regra antiga fica fora');
+assert.strictEqual(conv('mega_millions', [{ draw_date: '2024-01-02T00:00:00.000', winning_numbers: '01 02 03 04 05', mega_ball: '25' }])[0].extra, '25');
+const w = conv('win_4', [{ draw_date: '2026-12-23T00:00:00.000', midday_win_4: '7298', evening_win_4: '459' }]);
+assert.deepStrictEqual(w.map((x) => x.numbers.join('') + x.session[0]), ['0459e', '7298m']);
+const ida = m.desempacotar(jogo('win_4'), JSON.parse(m.empacotar(jogo('win_4'), w, true)));
+assert.deepStrictEqual(ida.map((x) => [x.numbers.join(''), x.session || 'evening']), [['0459', 'evening'], ['7298', 'midday']]);
+assert.ok(m.JOGOS.every((g) => g.completo || g.estado === 'CA'), 'só a Califórnia não oferece o histórico inteiro');
+
 assert.strictEqual(new Set(m.JOGOS.map((g) => g.id)).size, m.JOGOS.length);
 console.log(`✅ Motor ok — ${m.JOGOS.length} jogos`);
