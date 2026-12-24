@@ -9,6 +9,7 @@
 //  data/latest_all.json        resumo de todos os jogos (último sorteio + prêmio)
 //  data/<id>/history.json      histórico (jogos antigos: formato do data.ny.gov; novos: normalizado)
 //  data/<id>/completo.json     TODOS os sorteios da regra atual do jogo (só o app novo lê, sob demanda)
+//  data/<id>/recentes.json     só os últimos sorteios (download diário do app)
 //  data/status.json            saúde de cada fonte (o workflow avisa quando algo para de atualizar)
 // =============================================================================
 const fs = require('fs').promises;
@@ -16,6 +17,7 @@ const path = require('path');
 
 const PASTA = path.join(__dirname, 'data');
 const MAX_SORTEIOS = 1000;      // jogos novos (normalizados)
+const RECENTES = 90;            // sorteios em recentes.json
 const LIMITE_NY = 600;          // jogos antigos (dias de histórico)
 const AGENTE = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36';
 
@@ -501,6 +503,8 @@ async function atualizarCompleto(g, hist) {
   const recentes = g.ny ? linhasNY(g, hist).map((x) => normalizar(g, x)).filter(Boolean) : hist;
   linhas = juntar(linhas, recentes, Infinity);
   if (linhas.length) await fs.writeFile(arq, empacotar(g, linhas, cheio));
+  // os últimos sorteios num arquivo pequeno: é só isto que o app baixa no dia a dia (o resto vem dentro dele)
+  if (linhas.length) await fs.writeFile(path.join(PASTA, g.id, 'recentes.json'), empacotar(g, linhas.slice(0, RECENTES), cheio));
   return { total: linhas.length, desde: linhas.length ? linhas[linhas.length - 1].date : null, cheio, aviso };
 }
 
