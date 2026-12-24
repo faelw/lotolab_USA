@@ -4,7 +4,7 @@
     "midday_daily": "304",
     "evening_daily": "707",
     "midday_win_4": "7298",
-    "evening_win_4": "459"
+    "evening_win_4": "0459"
   },
   {
     "draw_date": "2026-12-22T00:00:00.000",
@@ -18,7 +18,7 @@
     "midday_daily": "597",
     "evening_daily": "230",
     "midday_win_4": "9643",
-    "evening_win_4": "892"
+    "evening_win_4": "0892"
   },
   {
     "draw_date": "2026-12-20T00:00:00.000",
@@ -53,13 +53,13 @@
     "midday_daily": "50",
     "evening_daily": "121",
     "midday_win_4": "6493",
-    "evening_win_4": "938"
+    "evening_win_4": "0938"
   },
   {
     "draw_date": "2026-12-15T00:00:00.000",
     "midday_daily": "665",
     "evening_daily": "917",
-    "midday_win_4": "286",
+    "midday_win_4": "0286",
     "evening_win_4": "8017"
   },
   {
@@ -74,7 +74,7 @@
     "midday_daily": "264",
     "evening_daily": "569",
     "midday_win_4": "3744",
-    "evening_win_4": "172"
+    "evening_win_4": "0172"
   },
   {
     "draw_date": "2026-12-12T00:00:00.000",
@@ -115,7 +115,7 @@
     "draw_date": "2026-12-07T00:00:00.000",
     "midday_daily": "609",
     "evening_daily": "469",
-    "midday_win_4": "607",
+    "midday_win_4": "0607",
     "evening_win_4": "5356"
   },
   {
@@ -137,13 +137,13 @@
     "midday_daily": "472",
     "evening_daily": "555",
     "midday_win_4": "1697",
-    "evening_win_4": "845"
+    "evening_win_4": "0845"
   },
   {
     "draw_date": "2026-12-03T00:00:00.000",
     "midday_daily": "812",
     "evening_daily": "616",
-    "midday_win_4": "852",
+    "midday_win_4": "0852",
     "evening_win_4": "4156"
   },
   {
@@ -185,7 +185,7 @@
     "draw_date": "2026-11-27T00:00:00.000",
     "midday_daily": "740",
     "evening_daily": "196",
-    "midday_win_4": "747",
+    "midday_win_4": "0747",
     "evening_win_4": "8137"
   },
   {
@@ -214,7 +214,7 @@
     "midday_daily": "697",
     "evening_daily": "700",
     "midday_win_4": "2050",
-    "evening_win_4": "465"
+    "evening_win_4": "0465"
   },
   {
     "draw_date": "2026-11-22T00:00:00.000",
@@ -256,7 +256,7 @@
     "midday_daily": "200",
     "evening_daily": "985",
     "midday_win_4": "4965",
-    "evening_win_4": "813"
+    "evening_win_4": "0813"
   },
   {
     "draw_date": "2026-11-16T00:00:00.000",

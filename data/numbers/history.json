@@ -50,7 +50,7 @@
   },
   {
     "draw_date": "2026-12-16T00:00:00.000",
-    "midday_daily": "50",
+    "midday_daily": "050",
     "evening_daily": "121",
     "midday_win_4": "6493",
     "evening_win_4": "938"
@@ -85,7 +85,7 @@
   },
   {
     "draw_date": "2026-12-11T00:00:00.000",
-    "midday_daily": "7",
+    "midday_daily": "007",
     "evening_daily": "977",
     "midday_win_4": "7717",
     "evening_win_4": "3303"
@@ -99,7 +99,7 @@
   },
   {
     "draw_date": "2026-12-09T00:00:00.000",
-    "midday_daily": "32",
+    "midday_daily": "032",
     "evening_daily": "743",
     "midday_win_4": "3795",
     "evening_win_4": "8095"
@@ -149,14 +149,14 @@
   {
     "draw_date": "2026-12-02T00:00:00.000",
     "midday_daily": "726",
-    "evening_daily": "88",
+    "evening_daily": "088",
     "midday_win_4": "2151",
     "evening_win_4": "2616"
   },
   {
     "draw_date": "2026-12-01T00:00:00.000",
     "midday_daily": "411",
-    "evening_daily": "69",
+    "evening_daily": "069",
     "midday_win_4": "4567",
     "evening_win_4": "1953"
   },
@@ -177,7 +177,7 @@
   {
     "draw_date": "2026-11-28T00:00:00.000",
     "midday_daily": "157",
-    "evening_daily": "50",
+    "evening_daily": "050",
     "midday_win_4": "6812",
     "evening_win_4": "3930"
   },
@@ -197,7 +197,7 @@
   },
   {
     "draw_date": "2026-11-25T00:00:00.000",
-    "midday_daily": "6",
+    "midday_daily": "006",
     "evening_daily": "908",
     "midday_win_4": "3239",
     "evening_win_4": "9610"
@@ -260,14 +260,14 @@
   },
   {
     "draw_date": "2026-11-16T00:00:00.000",
-    "midday_daily": "87",
+    "midday_daily": "087",
     "evening_daily": "427",
     "midday_win_4": "4009",
     "evening_win_4": "2121"
   },
   {
     "draw_date": "2026-11-15T00:00:00.000",
-    "midday_daily": "5",
+    "midday_daily": "005",
     "evening_daily": "551",
     "midday_win_4": "7074",
     "evening_win_4": "7685"
