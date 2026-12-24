@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:35:53.161Z",
+  "updated_at": "2026-12-24T22:59:40.662Z",
   "games": {
     "mega_millions": {
       "ultimo": "2026-12-22",
@@ -123,11 +123,11 @@
       }
     },
     "ca_daily3": {
-      "ultimo": "2026-12-23",
-      "sorteios": 362,
+      "ultimo": "2026-12-24",
+      "sorteios": 363,
       "erro": null,
       "completo": {
-        "total": 362,
+        "total": 363,
         "desde": "2026-06-26",
         "cheio": true,
         "aviso": null
