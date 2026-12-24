@@ -1,5 +1,12 @@
 [
   {
+    "draw_date": "2026-12-23T00:00:00.000",
+    "midday_daily": "304",
+    "evening_daily": "707",
+    "midday_win_4": "7298",
+    "evening_win_4": "459"
+  },
+  {
     "draw_date": "2026-12-22T00:00:00.000",
     "midday_daily": "425",
     "evening_daily": "517",
@@ -704,5 +711,3510 @@
     "evening_daily": "524",
     "midday_win_4": "9494",
     "evening_win_4": "5835"
+  },
+  {
+    "draw_date": "2026-09-13T00:00:00.000",
+    "midday_daily": "340",
+    "evening_daily": "553",
+    "midday_win_4": "7270",
+    "evening_win_4": "3238"
+  },
+  {
+    "draw_date": "2026-09-12T00:00:00.000",
+    "midday_daily": "097",
+    "evening_daily": "015",
+    "midday_win_4": "1460",
+    "evening_win_4": "8423"
+  },
+  {
+    "draw_date": "2026-09-11T00:00:00.000",
+    "midday_daily": "655",
+    "evening_daily": "991",
+    "midday_win_4": "8002",
+    "evening_win_4": "9914"
+  },
+  {
+    "draw_date": "2026-09-10T00:00:00.000",
+    "midday_daily": "116",
+    "evening_daily": "037",
+    "midday_win_4": "5689",
+    "evening_win_4": "5660"
+  },
+  {
+    "draw_date": "2026-09-09T00:00:00.000",
+    "midday_daily": "310",
+    "evening_daily": "015",
+    "midday_win_4": "1959",
+    "evening_win_4": "9849",
+    "midday_win_4_booster": "5",
+    "evening_win_4_booster": "5"
+  },
+  {
+    "draw_date": "2026-09-08T00:00:00.000",
+    "midday_daily": "655",
+    "evening_daily": "104",
+    "midday_win_4": "9872",
+    "evening_win_4": "7625"
+  },
+  {
+    "draw_date": "2026-09-07T00:00:00.000",
+    "midday_daily": "343",
+    "evening_daily": "682",
+    "midday_win_4": "4444",
+    "evening_win_4": "7229"
+  },
+  {
+    "draw_date": "2026-09-06T00:00:00.000",
+    "midday_daily": "077",
+    "evening_daily": "090",
+    "midday_win_4": "1358",
+    "evening_win_4": "2414"
+  },
+  {
+    "draw_date": "2026-09-05T00:00:00.000",
+    "midday_daily": "438",
+    "evening_daily": "086",
+    "midday_win_4": "1349",
+    "evening_win_4": "8171"
+  },
+  {
+    "draw_date": "2026-09-04T00:00:00.000",
+    "midday_daily": "886",
+    "evening_daily": "630",
+    "midday_win_4": "5601",
+    "evening_win_4": "4762"
+  },
+  {
+    "draw_date": "2026-09-03T00:00:00.000",
+    "midday_daily": "394",
+    "evening_daily": "116",
+    "midday_win_4": "4368",
+    "evening_win_4": "6000"
+  },
+  {
+    "draw_date": "2026-09-02T00:00:00.000",
+    "midday_daily": "913",
+    "evening_daily": "468",
+    "midday_win_4": "1614",
+    "evening_win_4": "1234",
+    "midday_win_4_booster": "10",
+    "evening_win_4_booster": "10"
+  },
+  {
+    "draw_date": "2026-09-01T00:00:00.000",
+    "midday_daily": "609",
+    "evening_daily": "748",
+    "midday_win_4": "2618",
+    "evening_win_4": "5616"
+  },
+  {
+    "draw_date": "2026-08-31T00:00:00.000",
+    "midday_daily": "115",
+    "evening_daily": "664",
+    "midday_win_4": "8264",
+    "evening_win_4": "5897"
+  },
+  {
+    "draw_date": "2026-08-30T00:00:00.000",
+    "midday_daily": "147",
+    "evening_daily": "096",
+    "midday_win_4": "8239",
+    "evening_win_4": "2245"
+  },
+  {
+    "draw_date": "2026-08-29T00:00:00.000",
+    "midday_daily": "659",
+    "evening_daily": "842",
+    "midday_win_4": "3597",
+    "evening_win_4": "6239"
+  },
+  {
+    "draw_date": "2026-08-28T00:00:00.000",
+    "midday_daily": "843",
+    "evening_daily": "648",
+    "midday_win_4": "8153",
+    "evening_win_4": "1621"
+  },
+  {
+    "draw_date": "2026-08-27T00:00:00.000",
+    "midday_daily": "078",
+    "evening_daily": "768",
+    "midday_win_4": "1540",
+    "evening_win_4": "3475"
+  },
+  {
+    "draw_date": "2026-08-26T00:00:00.000",
+    "midday_daily": "907",
+    "evening_daily": "068",
+    "midday_win_4": "6905",
+    "evening_win_4": "3760",
+    "midday_daily_booster": "10",
+    "evening_daily_booster": "15"
+  },
+  {
+    "draw_date": "2026-08-25T00:00:00.000",
+    "midday_daily": "682",
+    "evening_daily": "863",
+    "midday_win_4": "4711",
+    "evening_win_4": "7409"
+  },
+  {
+    "draw_date": "2026-08-24T00:00:00.000",
+    "midday_daily": "829",
+    "evening_daily": "681",
+    "midday_win_4": "7193",
+    "evening_win_4": "6442"
+  },
+  {
+    "draw_date": "2026-08-23T00:00:00.000",
+    "midday_daily": "765",
+    "evening_daily": "485",
+    "midday_win_4": "9532",
+    "evening_win_4": "0125"
+  },
+  {
+    "draw_date": "2026-08-22T00:00:00.000",
+    "midday_daily": "558",
+    "evening_daily": "571",
+    "midday_win_4": "8897",
+    "evening_win_4": "8550"
+  },
+  {
+    "draw_date": "2026-08-21T00:00:00.000",
+    "midday_daily": "975",
+    "evening_daily": "241",
+    "midday_win_4": "9953",
+    "evening_win_4": "7940"
+  },
+  {
+    "draw_date": "2026-08-20T00:00:00.000",
+    "midday_daily": "225",
+    "evening_daily": "907",
+    "midday_win_4": "1718",
+    "evening_win_4": "2615"
+  },
+  {
+    "draw_date": "2026-08-19T00:00:00.000",
+    "midday_daily": "403",
+    "evening_daily": "290",
+    "midday_win_4": "5834",
+    "evening_win_4": "0072",
+    "midday_daily_booster": "15",
+    "evening_daily_booster": "15"
+  },
+  {
+    "draw_date": "2026-08-18T00:00:00.000",
+    "midday_daily": "582",
+    "evening_daily": "415",
+    "midday_win_4": "1513",
+    "evening_win_4": "9256"
+  },
+  {
+    "draw_date": "2026-08-17T00:00:00.000",
+    "midday_daily": "003",
+    "evening_daily": "952",
+    "midday_win_4": "8370",
+    "evening_win_4": "5231"
+  },
+  {
+    "draw_date": "2026-08-16T00:00:00.000",
+    "midday_daily": "485",
+    "evening_daily": "429",
+    "midday_win_4": "1807",
+    "evening_win_4": "8034"
+  },
+  {
+    "draw_date": "2026-08-15T00:00:00.000",
+    "midday_daily": "523",
+    "evening_daily": "225",
+    "midday_win_4": "0974",
+    "evening_win_4": "3836"
+  },
+  {
+    "draw_date": "2026-08-14T00:00:00.000",
+    "midday_daily": "880",
+    "evening_daily": "021",
+    "midday_win_4": "2894",
+    "evening_win_4": "4161"
+  },
+  {
+    "draw_date": "2026-08-13T00:00:00.000",
+    "midday_daily": "128",
+    "evening_daily": "493",
+    "midday_win_4": "3466",
+    "evening_win_4": "0579"
+  },
+  {
+    "draw_date": "2026-08-12T00:00:00.000",
+    "midday_daily": "014",
+    "evening_daily": "057",
+    "midday_win_4": "3689",
+    "evening_win_4": "2458",
+    "midday_daily_booster": "15",
+    "evening_daily_booster": "10"
+  },
+  {
+    "draw_date": "2026-08-11T00:00:00.000",
+    "midday_daily": "117",
+    "evening_daily": "557",
+    "midday_win_4": "9990",
+    "evening_win_4": "0636"
+  },
+  {
+    "draw_date": "2026-08-10T00:00:00.000",
+    "midday_daily": "191",
+    "evening_daily": "254",
+    "midday_win_4": "2920",
+    "evening_win_4": "2987"
+  },
+  {
+    "draw_date": "2026-08-09T00:00:00.000",
+    "midday_daily": "852",
+    "evening_daily": "273",
+    "midday_win_4": "3373",
+    "evening_win_4": "8889"
+  },
+  {
+    "draw_date": "2026-08-08T00:00:00.000",
+    "midday_daily": "448",
+    "evening_daily": "379",
+    "midday_win_4": "5356",
+    "evening_win_4": "9817"
+  },
+  {
+    "draw_date": "2026-08-07T00:00:00.000",
+    "midday_daily": "732",
+    "evening_daily": "638",
+    "midday_win_4": "0588",
+    "evening_win_4": "1896"
+  },
+  {
+    "draw_date": "2026-08-06T00:00:00.000",
+    "midday_daily": "325",
+    "evening_daily": "408",
+    "midday_win_4": "8391",
+    "evening_win_4": "6148"
+  },
+  {
+    "draw_date": "2026-08-05T00:00:00.000",
+    "midday_daily": "185",
+    "evening_daily": "491",
+    "midday_win_4": "7082",
+    "evening_win_4": "8549",
+    "midday_daily_booster": "5",
+    "evening_daily_booster": "15"
+  },
+  {
+    "draw_date": "2026-08-04T00:00:00.000",
+    "midday_daily": "070",
+    "evening_daily": "091",
+    "midday_win_4": "8798",
+    "evening_win_4": "9226"
+  },
+  {
+    "draw_date": "2026-08-03T00:00:00.000",
+    "midday_daily": "558",
+    "evening_daily": "873",
+    "midday_win_4": "3121",
+    "evening_win_4": "5806"
+  },
+  {
+    "draw_date": "2026-08-02T00:00:00.000",
+    "midday_daily": "078",
+    "evening_daily": "246",
+    "midday_win_4": "5922",
+    "evening_win_4": "9388"
+  },
+  {
+    "draw_date": "2026-08-01T00:00:00.000",
+    "midday_daily": "276",
+    "evening_daily": "555",
+    "midday_win_4": "0813",
+    "evening_win_4": "5922"
+  },
+  {
+    "draw_date": "2026-07-31T00:00:00.000",
+    "midday_daily": "243",
+    "evening_daily": "848",
+    "midday_win_4": "9520",
+    "evening_win_4": "8732"
+  },
+  {
+    "draw_date": "2026-07-30T00:00:00.000",
+    "midday_daily": "023",
+    "evening_daily": "983",
+    "midday_win_4": "3107",
+    "evening_win_4": "1330"
+  },
+  {
+    "draw_date": "2026-07-29T00:00:00.000",
+    "midday_daily": "502",
+    "evening_daily": "061",
+    "midday_win_4": "3584",
+    "evening_win_4": "9554"
+  },
+  {
+    "draw_date": "2026-07-28T00:00:00.000",
+    "midday_daily": "888",
+    "evening_daily": "168",
+    "midday_win_4": "8027",
+    "evening_win_4": "7444"
+  },
+  {
+    "draw_date": "2026-07-27T00:00:00.000",
+    "midday_daily": "261",
+    "evening_daily": "132",
+    "midday_win_4": "8487",
+    "evening_win_4": "6716"
+  },
+  {
+    "draw_date": "2026-07-26T00:00:00.000",
+    "midday_daily": "435",
+    "evening_daily": "911",
+    "midday_win_4": "6983",
+    "evening_win_4": "9934"
+  },
+  {
+    "draw_date": "2026-07-25T00:00:00.000",
+    "midday_daily": "963",
+    "evening_daily": "832",
+    "midday_win_4": "2085",
+    "evening_win_4": "1279"
+  },
+  {
+    "draw_date": "2026-07-24T00:00:00.000",
+    "midday_daily": "540",
+    "evening_daily": "861",
+    "midday_win_4": "9468",
+    "evening_win_4": "5867"
+  },
+  {
+    "draw_date": "2026-07-23T00:00:00.000",
+    "midday_daily": "400",
+    "evening_daily": "535",
+    "midday_win_4": "9122",
+    "evening_win_4": "0668"
+  },
+  {
+    "draw_date": "2026-07-22T00:00:00.000",
+    "midday_daily": "635",
+    "evening_daily": "338",
+    "midday_win_4": "6145",
+    "evening_win_4": "9549"
+  },
+  {
+    "draw_date": "2026-07-21T00:00:00.000",
+    "midday_daily": "760",
+    "evening_daily": "371",
+    "midday_win_4": "2981",
+    "evening_win_4": "3680"
+  },
+  {
+    "draw_date": "2026-07-20T00:00:00.000",
+    "midday_daily": "084",
+    "evening_daily": "973",
+    "midday_win_4": "1233",
+    "evening_win_4": "7677"
+  },
+  {
+    "draw_date": "2026-07-19T00:00:00.000",
+    "midday_daily": "098",
+    "evening_daily": "170",
+    "midday_win_4": "3962",
+    "evening_win_4": "2670"
+  },
+  {
+    "draw_date": "2026-07-18T00:00:00.000",
+    "midday_daily": "527",
+    "evening_daily": "507",
+    "midday_win_4": "5078",
+    "evening_win_4": "2231"
+  },
+  {
+    "draw_date": "2026-07-17T00:00:00.000",
+    "midday_daily": "295",
+    "evening_daily": "419",
+    "midday_win_4": "3833",
+    "evening_win_4": "6285"
+  },
+  {
+    "draw_date": "2026-07-16T00:00:00.000",
+    "midday_daily": "809",
+    "evening_daily": "600",
+    "midday_win_4": "5413",
+    "evening_win_4": "2961"
+  },
+  {
+    "draw_date": "2026-07-15T00:00:00.000",
+    "midday_daily": "976",
+    "evening_daily": "800",
+    "midday_win_4": "7559",
+    "evening_win_4": "9699"
+  },
+  {
+    "draw_date": "2026-07-14T00:00:00.000",
+    "midday_daily": "140",
+    "evening_daily": "319",
+    "midday_win_4": "1731",
+    "evening_win_4": "0497"
+  },
+  {
+    "draw_date": "2026-07-13T00:00:00.000",
+    "midday_daily": "747",
+    "evening_daily": "580",
+    "midday_win_4": "1146",
+    "evening_win_4": "8259"
+  },
+  {
+    "draw_date": "2026-07-12T00:00:00.000",
+    "midday_daily": "056",
+    "evening_daily": "283",
+    "midday_win_4": "2900",
+    "evening_win_4": "2557"
+  },
+  {
+    "draw_date": "2026-07-11T00:00:00.000",
+    "midday_daily": "204",
+    "evening_daily": "979",
+    "midday_win_4": "0072",
+    "evening_win_4": "4143"
+  },
+  {
+    "draw_date": "2026-07-10T00:00:00.000",
+    "midday_daily": "020",
+    "evening_daily": "839",
+    "midday_win_4": "6865",
+    "evening_win_4": "5677"
+  },
+  {
+    "draw_date": "2026-07-09T00:00:00.000",
+    "midday_daily": "222",
+    "evening_daily": "380",
+    "midday_win_4": "4830",
+    "evening_win_4": "1085"
+  },
+  {
+    "draw_date": "2026-07-08T00:00:00.000",
+    "midday_daily": "853",
+    "evening_daily": "686",
+    "midday_win_4": "4501",
+    "evening_win_4": "4795"
+  },
+  {
+    "draw_date": "2026-07-07T00:00:00.000",
+    "midday_daily": "040",
+    "evening_daily": "698",
+    "midday_win_4": "1932",
+    "evening_win_4": "6883"
+  },
+  {
+    "draw_date": "2026-07-06T00:00:00.000",
+    "midday_daily": "438",
+    "evening_daily": "446",
+    "midday_win_4": "0042",
+    "evening_win_4": "7355"
+  },
+  {
+    "draw_date": "2026-07-05T00:00:00.000",
+    "midday_daily": "317",
+    "evening_daily": "471",
+    "midday_win_4": "6740",
+    "evening_win_4": "4856"
+  },
+  {
+    "draw_date": "2026-07-04T00:00:00.000",
+    "midday_daily": "536",
+    "evening_daily": "489",
+    "midday_win_4": "7606",
+    "evening_win_4": "2536"
+  },
+  {
+    "draw_date": "2026-07-03T00:00:00.000",
+    "midday_daily": "884",
+    "evening_daily": "182",
+    "midday_win_4": "1117",
+    "evening_win_4": "6378"
+  },
+  {
+    "draw_date": "2026-07-02T00:00:00.000",
+    "midday_daily": "301",
+    "evening_daily": "206",
+    "midday_win_4": "7653",
+    "evening_win_4": "6086"
+  },
+  {
+    "draw_date": "2026-07-01T00:00:00.000",
+    "midday_daily": "401",
+    "evening_daily": "925",
+    "midday_win_4": "6482",
+    "evening_win_4": "5736"
+  },
+  {
+    "draw_date": "2026-06-30T00:00:00.000",
+    "midday_daily": "658",
+    "evening_daily": "522",
+    "midday_win_4": "3435",
+    "evening_win_4": "2435"
+  },
+  {
+    "draw_date": "2026-06-29T00:00:00.000",
+    "midday_daily": "536",
+    "evening_daily": "542",
+    "midday_win_4": "0872",
+    "evening_win_4": "4557"
+  },
+  {
+    "draw_date": "2026-06-28T00:00:00.000",
+    "midday_daily": "457",
+    "evening_daily": "054",
+    "midday_win_4": "2164",
+    "evening_win_4": "3820"
+  },
+  {
+    "draw_date": "2026-06-27T00:00:00.000",
+    "midday_daily": "704",
+    "evening_daily": "116",
+    "midday_win_4": "9275",
+    "evening_win_4": "1508"
+  },
+  {
+    "draw_date": "2026-06-26T00:00:00.000",
+    "midday_daily": "061",
+    "evening_daily": "575",
+    "midday_win_4": "6664",
+    "evening_win_4": "1642"
+  },
+  {
+    "draw_date": "2026-06-25T00:00:00.000",
+    "midday_daily": "958",
+    "evening_daily": "723",
+    "midday_win_4": "2000",
+    "evening_win_4": "6193"
+  },
+  {
+    "draw_date": "2026-06-24T00:00:00.000",
+    "midday_daily": "828",
+    "evening_daily": "430",
+    "midday_win_4": "2167",
+    "evening_win_4": "5640"
+  },
+  {
+    "draw_date": "2026-06-23T00:00:00.000",
+    "midday_daily": "084",
+    "evening_daily": "515",
+    "midday_win_4": "7031",
+    "evening_win_4": "5665"
+  },
+  {
+    "draw_date": "2026-06-22T00:00:00.000",
+    "midday_daily": "750",
+    "evening_daily": "771",
+    "midday_win_4": "4416",
+    "evening_win_4": "4405"
+  },
+  {
+    "draw_date": "2026-06-21T00:00:00.000",
+    "midday_daily": "039",
+    "evening_daily": "465",
+    "midday_win_4": "1910",
+    "evening_win_4": "9932"
+  },
+  {
+    "draw_date": "2026-06-20T00:00:00.000",
+    "midday_daily": "176",
+    "evening_daily": "670",
+    "midday_win_4": "4088",
+    "evening_win_4": "2627"
+  },
+  {
+    "draw_date": "2026-06-19T00:00:00.000",
+    "midday_daily": "787",
+    "evening_daily": "611",
+    "midday_win_4": "4564",
+    "evening_win_4": "7362"
+  },
+  {
+    "draw_date": "2026-06-18T00:00:00.000",
+    "midday_daily": "085",
+    "evening_daily": "335",
+    "midday_win_4": "0669",
+    "evening_win_4": "0599"
+  },
+  {
+    "draw_date": "2026-06-17T00:00:00.000",
+    "midday_daily": "868",
+    "evening_daily": "097",
+    "midday_win_4": "7942",
+    "evening_win_4": "5231"
+  },
+  {
+    "draw_date": "2026-06-16T00:00:00.000",
+    "midday_daily": "876",
+    "evening_daily": "840",
+    "midday_win_4": "9616",
+    "evening_win_4": "3219"
+  },
+  {
+    "draw_date": "2026-06-15T00:00:00.000",
+    "midday_daily": "149",
+    "evening_daily": "381",
+    "midday_win_4": "9338",
+    "evening_win_4": "2102"
+  },
+  {
+    "draw_date": "2026-06-14T00:00:00.000",
+    "midday_daily": "330",
+    "evening_daily": "657",
+    "midday_win_4": "8297",
+    "evening_win_4": "0092"
+  },
+  {
+    "draw_date": "2026-06-13T00:00:00.000",
+    "midday_daily": "449",
+    "evening_daily": "392",
+    "midday_win_4": "0286",
+    "evening_win_4": "0785"
+  },
+  {
+    "draw_date": "2026-06-12T00:00:00.000",
+    "midday_daily": "324",
+    "evening_daily": "747",
+    "midday_win_4": "4789",
+    "evening_win_4": "8669"
+  },
+  {
+    "draw_date": "2026-06-11T00:00:00.000",
+    "midday_daily": "330",
+    "evening_daily": "539",
+    "midday_win_4": "3315",
+    "evening_win_4": "5248"
+  },
+  {
+    "draw_date": "2026-06-10T00:00:00.000",
+    "midday_daily": "993",
+    "evening_daily": "189",
+    "midday_win_4": "0800",
+    "evening_win_4": "7842"
+  },
+  {
+    "draw_date": "2026-06-09T00:00:00.000",
+    "midday_daily": "817",
+    "evening_daily": "452",
+    "midday_win_4": "6071",
+    "evening_win_4": "1498"
+  },
+  {
+    "draw_date": "2026-06-08T00:00:00.000",
+    "midday_daily": "395",
+    "evening_daily": "679",
+    "midday_win_4": "5180",
+    "evening_win_4": "2093"
+  },
+  {
+    "draw_date": "2026-06-07T00:00:00.000",
+    "midday_daily": "913",
+    "evening_daily": "926",
+    "midday_win_4": "1619",
+    "evening_win_4": "2607"
+  },
+  {
+    "draw_date": "2026-06-06T00:00:00.000",
+    "midday_daily": "816",
+    "evening_daily": "814",
+    "midday_win_4": "6868",
+    "evening_win_4": "4085"
+  },
+  {
+    "draw_date": "2026-06-05T00:00:00.000",
+    "midday_daily": "019",
+    "evening_daily": "955",
+    "midday_win_4": "4028",
+    "evening_win_4": "1773"
+  },
+  {
+    "draw_date": "2026-06-04T00:00:00.000",
+    "midday_daily": "481",
+    "evening_daily": "904",
+    "midday_win_4": "2560",
+    "evening_win_4": "8187"
+  },
+  {
+    "draw_date": "2026-06-03T00:00:00.000",
+    "midday_daily": "075",
+    "evening_daily": "348",
+    "midday_win_4": "3066",
+    "evening_win_4": "6512"
+  },
+  {
+    "draw_date": "2026-06-02T00:00:00.000",
+    "midday_daily": "033",
+    "evening_daily": "596",
+    "midday_win_4": "1657",
+    "evening_win_4": "9374"
+  },
+  {
+    "draw_date": "2026-06-01T00:00:00.000",
+    "midday_daily": "536",
+    "evening_daily": "447",
+    "midday_win_4": "7739",
+    "evening_win_4": "4208"
+  },
+  {
+    "draw_date": "2026-05-31T00:00:00.000",
+    "midday_daily": "764",
+    "evening_daily": "816",
+    "midday_win_4": "7563",
+    "evening_win_4": "8640"
+  },
+  {
+    "draw_date": "2026-05-30T00:00:00.000",
+    "midday_daily": "783",
+    "evening_daily": "194",
+    "midday_win_4": "5280",
+    "evening_win_4": "7622"
+  },
+  {
+    "draw_date": "2026-05-29T00:00:00.000",
+    "midday_daily": "827",
+    "evening_daily": "940",
+    "midday_win_4": "1473",
+    "evening_win_4": "4234"
+  },
+  {
+    "draw_date": "2026-05-28T00:00:00.000",
+    "midday_daily": "088",
+    "evening_daily": "458",
+    "midday_win_4": "2795",
+    "evening_win_4": "5487"
+  },
+  {
+    "draw_date": "2026-05-27T00:00:00.000",
+    "midday_daily": "100",
+    "evening_daily": "200",
+    "midday_win_4": "1342",
+    "evening_win_4": "9492"
+  },
+  {
+    "draw_date": "2026-05-26T00:00:00.000",
+    "midday_daily": "890",
+    "evening_daily": "763",
+    "midday_win_4": "1163",
+    "evening_win_4": "1063"
+  },
+  {
+    "draw_date": "2026-05-25T00:00:00.000",
+    "midday_daily": "665",
+    "evening_daily": "784",
+    "midday_win_4": "7578",
+    "evening_win_4": "2485"
+  },
+  {
+    "draw_date": "2026-05-24T00:00:00.000",
+    "midday_daily": "357",
+    "evening_daily": "133",
+    "midday_win_4": "7749",
+    "evening_win_4": "6815"
+  },
+  {
+    "draw_date": "2026-05-23T00:00:00.000",
+    "midday_daily": "175",
+    "evening_daily": "670",
+    "midday_win_4": "9908",
+    "evening_win_4": "7603"
+  },
+  {
+    "draw_date": "2026-05-22T00:00:00.000",
+    "midday_daily": "687",
+    "evening_daily": "178",
+    "midday_win_4": "9551",
+    "evening_win_4": "7267"
+  },
+  {
+    "draw_date": "2026-05-21T00:00:00.000",
+    "midday_daily": "931",
+    "evening_daily": "529",
+    "midday_win_4": "9905",
+    "evening_win_4": "7339"
+  },
+  {
+    "draw_date": "2026-05-20T00:00:00.000",
+    "midday_daily": "272",
+    "evening_daily": "992",
+    "midday_win_4": "7163",
+    "evening_win_4": "9234"
+  },
+  {
+    "draw_date": "2026-05-19T00:00:00.000",
+    "midday_daily": "293",
+    "evening_daily": "787",
+    "midday_win_4": "2709",
+    "evening_win_4": "7294"
+  },
+  {
+    "draw_date": "2026-05-18T00:00:00.000",
+    "midday_daily": "480",
+    "evening_daily": "605",
+    "midday_win_4": "9554",
+    "evening_win_4": "9639"
+  },
+  {
+    "draw_date": "2026-05-17T00:00:00.000",
+    "midday_daily": "999",
+    "evening_daily": "981",
+    "midday_win_4": "2746",
+    "evening_win_4": "4092"
+  },
+  {
+    "draw_date": "2026-05-16T00:00:00.000",
+    "midday_daily": "391",
+    "evening_daily": "781",
+    "midday_win_4": "6050",
+    "evening_win_4": "2930"
+  },
+  {
+    "draw_date": "2026-05-15T00:00:00.000",
+    "midday_daily": "905",
+    "evening_daily": "169",
+    "midday_win_4": "3616",
+    "evening_win_4": "4158"
+  },
+  {
+    "draw_date": "2026-05-14T00:00:00.000",
+    "midday_daily": "113",
+    "evening_daily": "228",
+    "midday_win_4": "3691",
+    "evening_win_4": "7017"
+  },
+  {
+    "draw_date": "2026-05-13T00:00:00.000",
+    "midday_daily": "003",
+    "evening_daily": "465",
+    "midday_win_4": "0884",
+    "evening_win_4": "2216"
+  },
+  {
+    "draw_date": "2026-05-12T00:00:00.000",
+    "midday_daily": "096",
+    "evening_daily": "846",
+    "midday_win_4": "5757",
+    "evening_win_4": "2400"
+  },
+  {
+    "draw_date": "2026-05-11T00:00:00.000",
+    "midday_daily": "533",
+    "evening_daily": "599",
+    "midday_win_4": "9076",
+    "evening_win_4": "9104"
+  },
+  {
+    "draw_date": "2026-05-10T00:00:00.000",
+    "midday_daily": "211",
+    "evening_daily": "657",
+    "midday_win_4": "5163",
+    "evening_win_4": "5598"
+  },
+  {
+    "draw_date": "2026-05-09T00:00:00.000",
+    "midday_daily": "732",
+    "evening_daily": "796",
+    "midday_win_4": "4888",
+    "evening_win_4": "1823"
+  },
+  {
+    "draw_date": "2026-05-08T00:00:00.000",
+    "midday_daily": "397",
+    "evening_daily": "717",
+    "midday_win_4": "1792",
+    "evening_win_4": "9673"
+  },
+  {
+    "draw_date": "2026-05-07T00:00:00.000",
+    "midday_daily": "614",
+    "evening_daily": "161",
+    "midday_win_4": "1059",
+    "evening_win_4": "1918"
+  },
+  {
+    "draw_date": "2026-05-06T00:00:00.000",
+    "midday_daily": "319",
+    "evening_daily": "402",
+    "midday_win_4": "5954",
+    "evening_win_4": "2653"
+  },
+  {
+    "draw_date": "2026-05-05T00:00:00.000",
+    "midday_daily": "531",
+    "evening_daily": "745",
+    "midday_win_4": "4734",
+    "evening_win_4": "7556"
+  },
+  {
+    "draw_date": "2026-05-04T00:00:00.000",
+    "midday_daily": "294",
+    "evening_daily": "892",
+    "midday_win_4": "5328",
+    "evening_win_4": "7205"
+  },
+  {
+    "draw_date": "2026-05-03T00:00:00.000",
+    "midday_daily": "458",
+    "evening_daily": "931",
+    "midday_win_4": "5751",
+    "evening_win_4": "5166"
+  },
+  {
+    "draw_date": "2026-05-02T00:00:00.000",
+    "midday_daily": "066",
+    "evening_daily": "586",
+    "midday_win_4": "1779",
+    "evening_win_4": "1680"
+  },
+  {
+    "draw_date": "2026-05-01T00:00:00.000",
+    "midday_daily": "903",
+    "evening_daily": "724",
+    "midday_win_4": "7865",
+    "evening_win_4": "1632"
+  },
+  {
+    "draw_date": "2026-04-30T00:00:00.000",
+    "midday_daily": "491",
+    "evening_daily": "876",
+    "midday_win_4": "1957",
+    "evening_win_4": "4204"
+  },
+  {
+    "draw_date": "2026-04-29T00:00:00.000",
+    "midday_daily": "052",
+    "evening_daily": "224",
+    "midday_win_4": "9404",
+    "evening_win_4": "8723"
+  },
+  {
+    "draw_date": "2026-04-28T00:00:00.000",
+    "midday_daily": "537",
+    "evening_daily": "058",
+    "midday_win_4": "4038",
+    "evening_win_4": "6662"
+  },
+  {
+    "draw_date": "2026-04-27T00:00:00.000",
+    "midday_daily": "090",
+    "evening_daily": "287",
+    "midday_win_4": "2243",
+    "evening_win_4": "0641"
+  },
+  {
+    "draw_date": "2026-04-26T00:00:00.000",
+    "midday_daily": "710",
+    "evening_daily": "254",
+    "midday_win_4": "6708",
+    "evening_win_4": "8244"
+  },
+  {
+    "draw_date": "2026-04-25T00:00:00.000",
+    "midday_daily": "080",
+    "evening_daily": "095",
+    "midday_win_4": "3392",
+    "evening_win_4": "3825"
+  },
+  {
+    "draw_date": "2026-04-24T00:00:00.000",
+    "midday_daily": "195",
+    "evening_daily": "055",
+    "midday_win_4": "5360",
+    "evening_win_4": "4965"
+  },
+  {
+    "draw_date": "2026-04-23T00:00:00.000",
+    "midday_daily": "985",
+    "evening_daily": "470",
+    "midday_win_4": "6200",
+    "evening_win_4": "7657"
+  },
+  {
+    "draw_date": "2026-04-22T00:00:00.000",
+    "midday_daily": "690",
+    "evening_daily": "156",
+    "midday_win_4": "3867",
+    "evening_win_4": "9950"
+  },
+  {
+    "draw_date": "2026-04-21T00:00:00.000",
+    "midday_daily": "718",
+    "evening_daily": "464",
+    "midday_win_4": "6123",
+    "evening_win_4": "4419"
+  },
+  {
+    "draw_date": "2026-04-20T00:00:00.000",
+    "midday_daily": "681",
+    "evening_daily": "018",
+    "midday_win_4": "9597",
+    "evening_win_4": "8956"
+  },
+  {
+    "draw_date": "2026-04-19T00:00:00.000",
+    "midday_daily": "945",
+    "evening_daily": "387",
+    "midday_win_4": "1033",
+    "evening_win_4": "2092"
+  },
+  {
+    "draw_date": "2026-04-18T00:00:00.000",
+    "midday_daily": "685",
+    "evening_daily": "890",
+    "midday_win_4": "7403",
+    "evening_win_4": "7843"
+  },
+  {
+    "draw_date": "2026-04-17T00:00:00.000",
+    "midday_daily": "604",
+    "evening_daily": "270",
+    "midday_win_4": "5081",
+    "evening_win_4": "2100"
+  },
+  {
+    "draw_date": "2026-04-16T00:00:00.000",
+    "midday_daily": "825",
+    "evening_daily": "793",
+    "midday_win_4": "9481",
+    "evening_win_4": "6976"
+  },
+  {
+    "draw_date": "2026-04-15T00:00:00.000",
+    "midday_daily": "123",
+    "evening_daily": "333",
+    "midday_win_4": "4542",
+    "evening_win_4": "9708"
+  },
+  {
+    "draw_date": "2026-04-14T00:00:00.000",
+    "midday_daily": "460",
+    "evening_daily": "381",
+    "midday_win_4": "2507",
+    "evening_win_4": "4630"
+  },
+  {
+    "draw_date": "2026-04-13T00:00:00.000",
+    "midday_daily": "775",
+    "evening_daily": "458",
+    "midday_win_4": "7305",
+    "evening_win_4": "1595"
+  },
+  {
+    "draw_date": "2026-04-12T00:00:00.000",
+    "midday_daily": "598",
+    "evening_daily": "216",
+    "midday_win_4": "7888",
+    "evening_win_4": "8531"
+  },
+  {
+    "draw_date": "2026-04-11T00:00:00.000",
+    "midday_daily": "756",
+    "evening_daily": "983",
+    "midday_win_4": "8093",
+    "evening_win_4": "4918"
+  },
+  {
+    "draw_date": "2026-04-10T00:00:00.000",
+    "midday_daily": "433",
+    "evening_daily": "789",
+    "midday_win_4": "0852",
+    "evening_win_4": "7189"
+  },
+  {
+    "draw_date": "2026-04-09T00:00:00.000",
+    "midday_daily": "365",
+    "evening_daily": "132",
+    "midday_win_4": "2022",
+    "evening_win_4": "8448"
+  },
+  {
+    "draw_date": "2026-04-08T00:00:00.000",
+    "midday_daily": "116",
+    "evening_daily": "736",
+    "midday_win_4": "6222",
+    "evening_win_4": "8158"
+  },
+  {
+    "draw_date": "2026-04-07T00:00:00.000",
+    "midday_daily": "279",
+    "evening_daily": "236",
+    "midday_win_4": "8447",
+    "evening_win_4": "0699"
+  },
+  {
+    "draw_date": "2026-04-06T00:00:00.000",
+    "midday_daily": "238",
+    "evening_daily": "519",
+    "midday_win_4": "3330",
+    "evening_win_4": "3832"
+  },
+  {
+    "draw_date": "2026-04-05T00:00:00.000",
+    "midday_daily": "090",
+    "evening_daily": "838",
+    "midday_win_4": "8940",
+    "evening_win_4": "3605"
+  },
+  {
+    "draw_date": "2026-04-04T00:00:00.000",
+    "midday_daily": "169",
+    "evening_daily": "292",
+    "midday_win_4": "4073",
+    "evening_win_4": "2725"
+  },
+  {
+    "draw_date": "2026-04-03T00:00:00.000",
+    "midday_daily": "956",
+    "evening_daily": "119",
+    "midday_win_4": "5624",
+    "evening_win_4": "8921"
+  },
+  {
+    "draw_date": "2026-04-02T00:00:00.000",
+    "midday_daily": "881",
+    "evening_daily": "741",
+    "midday_win_4": "7633",
+    "evening_win_4": "6224"
+  },
+  {
+    "draw_date": "2026-04-01T00:00:00.000",
+    "midday_daily": "013",
+    "evening_daily": "824",
+    "midday_win_4": "0503",
+    "evening_win_4": "9681"
+  },
+  {
+    "draw_date": "2026-03-31T00:00:00.000",
+    "midday_daily": "581",
+    "evening_daily": "890",
+    "midday_win_4": "9155",
+    "evening_win_4": "1730"
+  },
+  {
+    "draw_date": "2026-03-30T00:00:00.000",
+    "midday_daily": "091",
+    "evening_daily": "246",
+    "midday_win_4": "2378",
+    "evening_win_4": "5826"
+  },
+  {
+    "draw_date": "2026-03-29T00:00:00.000",
+    "midday_daily": "304",
+    "evening_daily": "508",
+    "midday_win_4": "0220",
+    "evening_win_4": "3229"
+  },
+  {
+    "draw_date": "2026-03-28T00:00:00.000",
+    "midday_daily": "562",
+    "evening_daily": "693",
+    "midday_win_4": "1671",
+    "evening_win_4": "4656"
+  },
+  {
+    "draw_date": "2026-03-27T00:00:00.000",
+    "midday_daily": "797",
+    "evening_daily": "463",
+    "midday_win_4": "6850",
+    "evening_win_4": "0261"
+  },
+  {
+    "draw_date": "2026-03-26T00:00:00.000",
+    "midday_daily": "904",
+    "evening_daily": "479",
+    "midday_win_4": "5823",
+    "evening_win_4": "1391"
+  },
+  {
+    "draw_date": "2026-03-25T00:00:00.000",
+    "midday_daily": "575",
+    "evening_daily": "673",
+    "midday_win_4": "3094",
+    "evening_win_4": "5269"
+  },
+  {
+    "draw_date": "2026-03-24T00:00:00.000",
+    "midday_daily": "539",
+    "evening_daily": "153",
+    "midday_win_4": "4609",
+    "evening_win_4": "2561"
+  },
+  {
+    "draw_date": "2026-03-23T00:00:00.000",
+    "midday_daily": "939",
+    "evening_daily": "409",
+    "midday_win_4": "0781",
+    "evening_win_4": "7956"
+  },
+  {
+    "draw_date": "2026-03-22T00:00:00.000",
+    "midday_daily": "892",
+    "evening_daily": "618",
+    "midday_win_4": "4513",
+    "evening_win_4": "0783"
+  },
+  {
+    "draw_date": "2026-03-21T00:00:00.000",
+    "midday_daily": "271",
+    "evening_daily": "899",
+    "midday_win_4": "7486",
+    "evening_win_4": "2193"
+  },
+  {
+    "draw_date": "2026-03-20T00:00:00.000",
+    "midday_daily": "401",
+    "evening_daily": "055",
+    "midday_win_4": "5470",
+    "evening_win_4": "0565"
+  },
+  {
+    "draw_date": "2026-03-19T00:00:00.000",
+    "midday_daily": "303",
+    "evening_daily": "047",
+    "midday_win_4": "1392",
+    "evening_win_4": "8166"
+  },
+  {
+    "draw_date": "2026-03-18T00:00:00.000",
+    "midday_daily": "578",
+    "evening_daily": "299",
+    "midday_win_4": "7206",
+    "evening_win_4": "8960"
+  },
+  {
+    "draw_date": "2026-03-17T00:00:00.000",
+    "midday_daily": "829",
+    "evening_daily": "744",
+    "midday_win_4": "4391",
+    "evening_win_4": "8102"
+  },
+  {
+    "draw_date": "2026-03-16T00:00:00.000",
+    "midday_daily": "159",
+    "evening_daily": "797",
+    "midday_win_4": "2360",
+    "evening_win_4": "4407"
+  },
+  {
+    "draw_date": "2026-03-15T00:00:00.000",
+    "midday_daily": "812",
+    "evening_daily": "801",
+    "midday_win_4": "7295",
+    "evening_win_4": "6276"
+  },
+  {
+    "draw_date": "2026-03-14T00:00:00.000",
+    "midday_daily": "495",
+    "evening_daily": "723",
+    "midday_win_4": "5681",
+    "evening_win_4": "6031"
+  },
+  {
+    "draw_date": "2026-03-13T00:00:00.000",
+    "midday_daily": "340",
+    "evening_daily": "986",
+    "midday_win_4": "1698",
+    "evening_win_4": "7879"
+  },
+  {
+    "draw_date": "2026-03-12T00:00:00.000",
+    "midday_daily": "354",
+    "evening_daily": "865",
+    "midday_win_4": "8561",
+    "evening_win_4": "5354"
+  },
+  {
+    "draw_date": "2026-03-11T00:00:00.000",
+    "midday_daily": "370",
+    "evening_daily": "147",
+    "midday_win_4": "1936",
+    "evening_win_4": "3654"
+  },
+  {
+    "draw_date": "2026-03-10T00:00:00.000",
+    "midday_daily": "119",
+    "evening_daily": "082",
+    "midday_win_4": "5073",
+    "evening_win_4": "1105"
+  },
+  {
+    "draw_date": "2026-03-09T00:00:00.000",
+    "midday_daily": "900",
+    "evening_daily": "298",
+    "midday_win_4": "7330",
+    "evening_win_4": "4408"
+  },
+  {
+    "draw_date": "2026-03-08T00:00:00.000",
+    "midday_daily": "100",
+    "evening_daily": "147",
+    "midday_win_4": "8908",
+    "evening_win_4": "7653"
+  },
+  {
+    "draw_date": "2026-03-07T00:00:00.000",
+    "midday_daily": "087",
+    "evening_daily": "651",
+    "midday_win_4": "5164",
+    "evening_win_4": "4302"
+  },
+  {
+    "draw_date": "2026-03-06T00:00:00.000",
+    "midday_daily": "134",
+    "evening_daily": "053",
+    "midday_win_4": "3559",
+    "evening_win_4": "0283"
+  },
+  {
+    "draw_date": "2026-03-05T00:00:00.000",
+    "midday_daily": "129",
+    "evening_daily": "447",
+    "midday_win_4": "6139",
+    "evening_win_4": "8681"
+  },
+  {
+    "draw_date": "2026-03-04T00:00:00.000",
+    "midday_daily": "318",
+    "evening_daily": "270",
+    "midday_win_4": "5214",
+    "evening_win_4": "8896"
+  },
+  {
+    "draw_date": "2026-03-03T00:00:00.000",
+    "midday_daily": "632",
+    "evening_daily": "094",
+    "midday_win_4": "5734",
+    "evening_win_4": "6212"
+  },
+  {
+    "draw_date": "2026-03-02T00:00:00.000",
+    "midday_daily": "543",
+    "evening_daily": "917",
+    "midday_win_4": "8572",
+    "evening_win_4": "4686"
+  },
+  {
+    "draw_date": "2026-03-01T00:00:00.000",
+    "midday_daily": "133",
+    "evening_daily": "089",
+    "midday_win_4": "7875",
+    "evening_win_4": "7358"
+  },
+  {
+    "draw_date": "2026-02-28T00:00:00.000",
+    "midday_daily": "360",
+    "evening_daily": "722",
+    "midday_win_4": "4256",
+    "evening_win_4": "5076"
+  },
+  {
+    "draw_date": "2026-02-27T00:00:00.000",
+    "midday_daily": "262",
+    "evening_daily": "440",
+    "midday_win_4": "6155",
+    "evening_win_4": "6506"
+  },
+  {
+    "draw_date": "2026-02-26T00:00:00.000",
+    "midday_daily": "925",
+    "evening_daily": "727",
+    "midday_win_4": "8704",
+    "evening_win_4": "2002"
+  },
+  {
+    "draw_date": "2026-02-25T00:00:00.000",
+    "midday_daily": "999",
+    "evening_daily": "566",
+    "midday_win_4": "4656",
+    "evening_win_4": "8691"
+  },
+  {
+    "draw_date": "2026-02-24T00:00:00.000",
+    "midday_daily": "585",
+    "evening_daily": "902",
+    "midday_win_4": "1253",
+    "evening_win_4": "4854"
+  },
+  {
+    "draw_date": "2026-02-23T00:00:00.000",
+    "midday_daily": "426",
+    "evening_daily": "140",
+    "midday_win_4": "5255",
+    "evening_win_4": "8076"
+  },
+  {
+    "draw_date": "2026-02-22T00:00:00.000",
+    "midday_daily": "653",
+    "evening_daily": "053",
+    "midday_win_4": "9837",
+    "evening_win_4": "8686"
+  },
+  {
+    "draw_date": "2026-02-21T00:00:00.000",
+    "midday_daily": "707",
+    "evening_daily": "957",
+    "midday_win_4": "8515",
+    "evening_win_4": "8122"
+  },
+  {
+    "draw_date": "2026-02-20T00:00:00.000",
+    "midday_daily": "417",
+    "evening_daily": "337",
+    "midday_win_4": "8396",
+    "evening_win_4": "5076"
+  },
+  {
+    "draw_date": "2026-02-19T00:00:00.000",
+    "midday_daily": "501",
+    "evening_daily": "768",
+    "midday_win_4": "6903",
+    "evening_win_4": "2294"
+  },
+  {
+    "draw_date": "2026-02-18T00:00:00.000",
+    "midday_daily": "954",
+    "evening_daily": "428",
+    "midday_win_4": "7213",
+    "evening_win_4": "8244"
+  },
+  {
+    "draw_date": "2026-02-17T00:00:00.000",
+    "midday_daily": "578",
+    "evening_daily": "231",
+    "midday_win_4": "8217",
+    "evening_win_4": "4035"
+  },
+  {
+    "draw_date": "2026-02-16T00:00:00.000",
+    "midday_daily": "423",
+    "evening_daily": "233",
+    "midday_win_4": "1925",
+    "evening_win_4": "4254"
+  },
+  {
+    "draw_date": "2026-02-15T00:00:00.000",
+    "midday_daily": "687",
+    "evening_daily": "759",
+    "midday_win_4": "5758",
+    "evening_win_4": "5575"
+  },
+  {
+    "draw_date": "2026-02-14T00:00:00.000",
+    "midday_daily": "942",
+    "evening_daily": "548",
+    "midday_win_4": "8911",
+    "evening_win_4": "8820"
+  },
+  {
+    "draw_date": "2026-02-13T00:00:00.000",
+    "midday_daily": "121",
+    "evening_daily": "117",
+    "midday_win_4": "7515",
+    "evening_win_4": "6175"
+  },
+  {
+    "draw_date": "2026-02-12T00:00:00.000",
+    "midday_daily": "866",
+    "evening_daily": "635",
+    "midday_win_4": "3681",
+    "evening_win_4": "7465"
+  },
+  {
+    "draw_date": "2026-02-11T00:00:00.000",
+    "midday_daily": "119",
+    "evening_daily": "909",
+    "midday_win_4": "8383",
+    "evening_win_4": "8106"
+  },
+  {
+    "draw_date": "2026-02-10T00:00:00.000",
+    "midday_daily": "073",
+    "evening_daily": "570",
+    "midday_win_4": "8548",
+    "evening_win_4": "2771"
+  },
+  {
+    "draw_date": "2026-02-09T00:00:00.000",
+    "midday_daily": "646",
+    "evening_daily": "394",
+    "midday_win_4": "0633",
+    "evening_win_4": "1849"
+  },
+  {
+    "draw_date": "2026-02-08T00:00:00.000",
+    "midday_daily": "485",
+    "evening_daily": "734",
+    "midday_win_4": "3466",
+    "evening_win_4": "2686"
+  },
+  {
+    "draw_date": "2026-02-07T00:00:00.000",
+    "midday_daily": "748",
+    "evening_daily": "983",
+    "midday_win_4": "4325",
+    "evening_win_4": "9363"
+  },
+  {
+    "draw_date": "2026-02-06T00:00:00.000",
+    "midday_daily": "166",
+    "evening_daily": "591",
+    "midday_win_4": "4684",
+    "evening_win_4": "6184"
+  },
+  {
+    "draw_date": "2026-02-05T00:00:00.000",
+    "midday_daily": "480",
+    "evening_daily": "759",
+    "midday_win_4": "7183",
+    "evening_win_4": "3326"
+  },
+  {
+    "draw_date": "2026-02-04T00:00:00.000",
+    "midday_daily": "021",
+    "evening_daily": "547",
+    "midday_win_4": "1330",
+    "evening_win_4": "1333"
+  },
+  {
+    "draw_date": "2026-02-03T00:00:00.000",
+    "midday_daily": "815",
+    "evening_daily": "379",
+    "midday_win_4": "2647",
+    "evening_win_4": "9474"
+  },
+  {
+    "draw_date": "2026-02-02T00:00:00.000",
+    "midday_daily": "475",
+    "evening_daily": "945",
+    "midday_win_4": "3962",
+    "evening_win_4": "5330"
+  },
+  {
+    "draw_date": "2026-02-01T00:00:00.000",
+    "midday_daily": "816",
+    "evening_daily": "061",
+    "midday_win_4": "1220",
+    "evening_win_4": "1465"
+  },
+  {
+    "draw_date": "2026-01-31T00:00:00.000",
+    "midday_daily": "117",
+    "evening_daily": "732",
+    "midday_win_4": "5964",
+    "evening_win_4": "1977"
+  },
+  {
+    "draw_date": "2026-01-30T00:00:00.000",
+    "midday_daily": "123",
+    "evening_daily": "415",
+    "midday_win_4": "8188",
+    "evening_win_4": "2968"
+  },
+  {
+    "draw_date": "2026-01-29T00:00:00.000",
+    "midday_daily": "152",
+    "evening_daily": "592",
+    "midday_win_4": "3391",
+    "evening_win_4": "2006"
+  },
+  {
+    "draw_date": "2026-01-28T00:00:00.000",
+    "midday_daily": "090",
+    "evening_daily": "733",
+    "midday_win_4": "1044",
+    "evening_win_4": "7906"
+  },
+  {
+    "draw_date": "2026-01-27T00:00:00.000",
+    "midday_daily": "517",
+    "evening_daily": "065",
+    "midday_win_4": "1550",
+    "evening_win_4": "0495"
+  },
+  {
+    "draw_date": "2026-01-26T00:00:00.000",
+    "midday_daily": "076",
+    "evening_daily": "866",
+    "midday_win_4": "5395",
+    "evening_win_4": "9094"
+  },
+  {
+    "draw_date": "2026-01-25T00:00:00.000",
+    "midday_daily": "977",
+    "evening_daily": "183",
+    "midday_win_4": "9983",
+    "evening_win_4": "1673"
+  },
+  {
+    "draw_date": "2026-01-24T00:00:00.000",
+    "midday_daily": "716",
+    "evening_daily": "551",
+    "midday_win_4": "7376",
+    "evening_win_4": "1960"
+  },
+  {
+    "draw_date": "2026-01-23T00:00:00.000",
+    "midday_daily": "389",
+    "evening_daily": "771",
+    "midday_win_4": "0814",
+    "evening_win_4": "8035"
+  },
+  {
+    "draw_date": "2026-01-22T00:00:00.000",
+    "midday_daily": "981",
+    "evening_daily": "787",
+    "midday_win_4": "2444",
+    "evening_win_4": "0077"
+  },
+  {
+    "draw_date": "2026-01-21T00:00:00.000",
+    "midday_daily": "616",
+    "evening_daily": "233",
+    "midday_win_4": "9347",
+    "evening_win_4": "2616"
+  },
+  {
+    "draw_date": "2026-01-20T00:00:00.000",
+    "midday_daily": "479",
+    "evening_daily": "406",
+    "midday_win_4": "0905",
+    "evening_win_4": "0047"
+  },
+  {
+    "draw_date": "2026-01-19T00:00:00.000",
+    "midday_daily": "769",
+    "evening_daily": "440",
+    "midday_win_4": "3971",
+    "evening_win_4": "1959"
+  },
+  {
+    "draw_date": "2026-01-18T00:00:00.000",
+    "midday_daily": "682",
+    "evening_daily": "094",
+    "midday_win_4": "1501",
+    "evening_win_4": "9195"
+  },
+  {
+    "draw_date": "2026-01-17T00:00:00.000",
+    "midday_daily": "904",
+    "evening_daily": "285",
+    "midday_win_4": "0804",
+    "evening_win_4": "9988"
+  },
+  {
+    "draw_date": "2026-01-16T00:00:00.000",
+    "midday_daily": "539",
+    "evening_daily": "496",
+    "midday_win_4": "8350",
+    "evening_win_4": "8072"
+  },
+  {
+    "draw_date": "2026-01-15T00:00:00.000",
+    "midday_daily": "901",
+    "evening_daily": "684",
+    "midday_win_4": "0617",
+    "evening_win_4": "3889"
+  },
+  {
+    "draw_date": "2026-01-14T00:00:00.000",
+    "midday_daily": "519",
+    "evening_daily": "402",
+    "midday_win_4": "6250",
+    "evening_win_4": "9719"
+  },
+  {
+    "draw_date": "2026-01-13T00:00:00.000",
+    "midday_daily": "009",
+    "evening_daily": "018",
+    "midday_win_4": "1172",
+    "evening_win_4": "8340"
+  },
+  {
+    "draw_date": "2026-01-12T00:00:00.000",
+    "midday_daily": "924",
+    "evening_daily": "586",
+    "midday_win_4": "4945",
+    "evening_win_4": "9544"
+  },
+  {
+    "draw_date": "2026-01-11T00:00:00.000",
+    "midday_daily": "992",
+    "evening_daily": "091",
+    "midday_win_4": "2990",
+    "evening_win_4": "2926"
+  },
+  {
+    "draw_date": "2026-01-10T00:00:00.000",
+    "midday_daily": "052",
+    "evening_daily": "456",
+    "midday_win_4": "4707",
+    "evening_win_4": "9493"
+  },
+  {
+    "draw_date": "2026-01-09T00:00:00.000",
+    "midday_daily": "989",
+    "evening_daily": "835",
+    "midday_win_4": "0945",
+    "evening_win_4": "1090"
+  },
+  {
+    "draw_date": "2026-01-08T00:00:00.000",
+    "midday_daily": "199",
+    "evening_daily": "732",
+    "midday_win_4": "6729",
+    "evening_win_4": "6957"
+  },
+  {
+    "draw_date": "2026-01-07T00:00:00.000",
+    "midday_daily": "916",
+    "evening_daily": "286",
+    "midday_win_4": "6118",
+    "evening_win_4": "5927"
+  },
+  {
+    "draw_date": "2026-01-06T00:00:00.000",
+    "midday_daily": "181",
+    "evening_daily": "342",
+    "midday_win_4": "2666",
+    "evening_win_4": "4424"
+  },
+  {
+    "draw_date": "2026-01-05T00:00:00.000",
+    "midday_daily": "080",
+    "evening_daily": "735",
+    "midday_win_4": "8363",
+    "evening_win_4": "8223"
+  },
+  {
+    "draw_date": "2026-01-04T00:00:00.000",
+    "midday_daily": "793",
+    "evening_daily": "489",
+    "midday_win_4": "8404",
+    "evening_win_4": "6731"
+  },
+  {
+    "draw_date": "2026-01-03T00:00:00.000",
+    "midday_daily": "243",
+    "evening_daily": "679",
+    "midday_win_4": "4540",
+    "evening_win_4": "1279"
+  },
+  {
+    "draw_date": "2026-01-02T00:00:00.000",
+    "midday_daily": "998",
+    "evening_daily": "256",
+    "midday_win_4": "3630",
+    "evening_win_4": "8049"
+  },
+  {
+    "draw_date": "2026-01-01T00:00:00.000",
+    "midday_daily": "117",
+    "evening_daily": "174",
+    "midday_win_4": "5546",
+    "evening_win_4": "3317"
+  },
+  {
+    "draw_date": "2025-12-31T00:00:00.000",
+    "midday_daily": "419",
+    "evening_daily": "116",
+    "midday_win_4": "2328",
+    "evening_win_4": "3796"
+  },
+  {
+    "draw_date": "2025-12-30T00:00:00.000",
+    "midday_daily": "051",
+    "evening_daily": "132",
+    "midday_win_4": "9488",
+    "evening_win_4": "3503"
+  },
+  {
+    "draw_date": "2025-12-29T00:00:00.000",
+    "midday_daily": "321",
+    "evening_daily": "195",
+    "midday_win_4": "7337",
+    "evening_win_4": "1372"
+  },
+  {
+    "draw_date": "2025-12-28T00:00:00.000",
+    "midday_daily": "498",
+    "evening_daily": "353",
+    "midday_win_4": "0985",
+    "evening_win_4": "4295"
+  },
+  {
+    "draw_date": "2025-12-27T00:00:00.000",
+    "midday_daily": "893",
+    "evening_daily": "050",
+    "midday_win_4": "0705",
+    "evening_win_4": "2919"
+  },
+  {
+    "draw_date": "2025-12-26T00:00:00.000",
+    "midday_daily": "464",
+    "evening_daily": "114",
+    "midday_win_4": "4573",
+    "evening_win_4": "2600"
+  },
+  {
+    "draw_date": "2025-12-25T00:00:00.000",
+    "midday_daily": "783",
+    "evening_daily": "661",
+    "midday_win_4": "0334",
+    "evening_win_4": "7373"
+  },
+  {
+    "draw_date": "2025-12-24T00:00:00.000",
+    "midday_daily": "475",
+    "evening_daily": "110",
+    "midday_win_4": "1922",
+    "evening_win_4": "0640"
+  },
+  {
+    "draw_date": "2025-12-23T00:00:00.000",
+    "midday_daily": "580",
+    "evening_daily": "298",
+    "midday_win_4": "6223",
+    "evening_win_4": "7643"
+  },
+  {
+    "draw_date": "2025-12-22T00:00:00.000",
+    "midday_daily": "203",
+    "evening_daily": "251",
+    "midday_win_4": "5082",
+    "evening_win_4": "2919"
+  },
+  {
+    "draw_date": "2025-12-21T00:00:00.000",
+    "midday_daily": "402",
+    "evening_daily": "524",
+    "midday_win_4": "9620",
+    "evening_win_4": "1601"
+  },
+  {
+    "draw_date": "2025-12-20T00:00:00.000",
+    "midday_daily": "058",
+    "evening_daily": "940",
+    "midday_win_4": "1141",
+    "evening_win_4": "1502"
+  },
+  {
+    "draw_date": "2025-12-19T00:00:00.000",
+    "midday_daily": "195",
+    "evening_daily": "978",
+    "midday_win_4": "8650",
+    "evening_win_4": "6144"
+  },
+  {
+    "draw_date": "2025-12-18T00:00:00.000",
+    "midday_daily": "851",
+    "evening_daily": "594",
+    "midday_win_4": "1902",
+    "evening_win_4": "3308"
+  },
+  {
+    "draw_date": "2025-12-17T00:00:00.000",
+    "midday_daily": "458",
+    "evening_daily": "231",
+    "midday_win_4": "0143",
+    "evening_win_4": "0930"
+  },
+  {
+    "draw_date": "2025-12-16T00:00:00.000",
+    "midday_daily": "584",
+    "evening_daily": "732",
+    "midday_win_4": "2128",
+    "evening_win_4": "0868"
+  },
+  {
+    "draw_date": "2025-12-15T00:00:00.000",
+    "midday_daily": "394",
+    "evening_daily": "262",
+    "midday_win_4": "9114",
+    "evening_win_4": "0271"
+  },
+  {
+    "draw_date": "2025-12-14T00:00:00.000",
+    "midday_daily": "835",
+    "evening_daily": "891",
+    "midday_win_4": "3209",
+    "evening_win_4": "8858"
+  },
+  {
+    "draw_date": "2025-12-13T00:00:00.000",
+    "midday_daily": "707",
+    "evening_daily": "755",
+    "midday_win_4": "9192",
+    "evening_win_4": "3588"
+  },
+  {
+    "draw_date": "2025-12-12T00:00:00.000",
+    "midday_daily": "122",
+    "evening_daily": "865",
+    "midday_win_4": "0554",
+    "evening_win_4": "0175"
+  },
+  {
+    "draw_date": "2025-12-11T00:00:00.000",
+    "midday_daily": "030",
+    "evening_daily": "172",
+    "midday_win_4": "4264",
+    "evening_win_4": "2291"
+  },
+  {
+    "draw_date": "2025-12-10T00:00:00.000",
+    "midday_daily": "286",
+    "evening_daily": "758",
+    "midday_win_4": "8145",
+    "evening_win_4": "1503"
+  },
+  {
+    "draw_date": "2025-12-09T00:00:00.000",
+    "midday_daily": "973",
+    "evening_daily": "402",
+    "midday_win_4": "2639",
+    "evening_win_4": "9974"
+  },
+  {
+    "draw_date": "2025-12-08T00:00:00.000",
+    "midday_daily": "929",
+    "evening_daily": "345",
+    "midday_win_4": "9378",
+    "evening_win_4": "3875"
+  },
+  {
+    "draw_date": "2025-12-07T00:00:00.000",
+    "midday_daily": "548",
+    "evening_daily": "579",
+    "midday_win_4": "0115",
+    "evening_win_4": "5013"
+  },
+  {
+    "draw_date": "2025-12-06T00:00:00.000",
+    "midday_daily": "887",
+    "evening_daily": "908",
+    "midday_win_4": "7821",
+    "evening_win_4": "5676"
+  },
+  {
+    "draw_date": "2025-12-05T00:00:00.000",
+    "midday_daily": "042",
+    "evening_daily": "836",
+    "midday_win_4": "8476",
+    "evening_win_4": "5748"
+  },
+  {
+    "draw_date": "2025-12-04T00:00:00.000",
+    "midday_daily": "984",
+    "evening_daily": "235",
+    "midday_win_4": "9647",
+    "evening_win_4": "9328"
+  },
+  {
+    "draw_date": "2025-12-03T00:00:00.000",
+    "midday_daily": "614",
+    "evening_daily": "694",
+    "midday_win_4": "4981",
+    "evening_win_4": "5848"
+  },
+  {
+    "draw_date": "2025-12-02T00:00:00.000",
+    "midday_daily": "483",
+    "evening_daily": "521",
+    "midday_win_4": "4195",
+    "evening_win_4": "6873"
+  },
+  {
+    "draw_date": "2025-12-01T00:00:00.000",
+    "midday_daily": "164",
+    "evening_daily": "602",
+    "midday_win_4": "9283",
+    "evening_win_4": "3231"
+  },
+  {
+    "draw_date": "2025-11-30T00:00:00.000",
+    "midday_daily": "756",
+    "evening_daily": "950",
+    "midday_win_4": "8277",
+    "evening_win_4": "2686"
+  },
+  {
+    "draw_date": "2025-11-29T00:00:00.000",
+    "midday_daily": "808",
+    "evening_daily": "610",
+    "midday_win_4": "9055",
+    "evening_win_4": "7534"
+  },
+  {
+    "draw_date": "2025-11-28T00:00:00.000",
+    "midday_daily": "900",
+    "evening_daily": "575",
+    "midday_win_4": "3714",
+    "evening_win_4": "8911"
+  },
+  {
+    "draw_date": "2025-11-27T00:00:00.000",
+    "midday_daily": "834",
+    "evening_daily": "792",
+    "midday_win_4": "8270",
+    "evening_win_4": "9969"
+  },
+  {
+    "draw_date": "2025-11-26T00:00:00.000",
+    "midday_daily": "402",
+    "evening_daily": "858",
+    "midday_win_4": "5597",
+    "evening_win_4": "4307"
+  },
+  {
+    "draw_date": "2025-11-25T00:00:00.000",
+    "midday_daily": "961",
+    "evening_daily": "882",
+    "midday_win_4": "5763",
+    "evening_win_4": "2440"
+  },
+  {
+    "draw_date": "2025-11-24T00:00:00.000",
+    "midday_daily": "356",
+    "evening_daily": "679",
+    "midday_win_4": "5931",
+    "evening_win_4": "7019"
+  },
+  {
+    "draw_date": "2025-11-23T00:00:00.000",
+    "midday_daily": "716",
+    "evening_daily": "997",
+    "midday_win_4": "7850",
+    "evening_win_4": "8491"
+  },
+  {
+    "draw_date": "2025-11-22T00:00:00.000",
+    "midday_daily": "759",
+    "evening_daily": "821",
+    "midday_win_4": "8315",
+    "evening_win_4": "8527"
+  },
+  {
+    "draw_date": "2025-11-21T00:00:00.000",
+    "midday_daily": "165",
+    "evening_daily": "082",
+    "midday_win_4": "0306",
+    "evening_win_4": "3098"
+  },
+  {
+    "draw_date": "2025-11-20T00:00:00.000",
+    "midday_daily": "333",
+    "evening_daily": "639",
+    "midday_win_4": "7236",
+    "evening_win_4": "1476"
+  },
+  {
+    "draw_date": "2025-11-19T00:00:00.000",
+    "midday_daily": "859",
+    "evening_daily": "328",
+    "midday_win_4": "3353",
+    "evening_win_4": "2666"
+  },
+  {
+    "draw_date": "2025-11-18T00:00:00.000",
+    "midday_daily": "557",
+    "evening_daily": "583",
+    "midday_win_4": "4470",
+    "evening_win_4": "5466"
+  },
+  {
+    "draw_date": "2025-11-17T00:00:00.000",
+    "midday_daily": "448",
+    "evening_daily": "655",
+    "midday_win_4": "2284",
+    "evening_win_4": "0979"
+  },
+  {
+    "draw_date": "2025-11-16T00:00:00.000",
+    "midday_daily": "333",
+    "evening_daily": "011",
+    "midday_win_4": "0105",
+    "evening_win_4": "7488"
+  },
+  {
+    "draw_date": "2025-11-15T00:00:00.000",
+    "midday_daily": "484",
+    "evening_daily": "815",
+    "midday_win_4": "4244",
+    "evening_win_4": "8312"
+  },
+  {
+    "draw_date": "2025-11-14T00:00:00.000",
+    "midday_daily": "070",
+    "evening_daily": "402",
+    "midday_win_4": "9200",
+    "evening_win_4": "7094"
+  },
+  {
+    "draw_date": "2025-11-13T00:00:00.000",
+    "midday_daily": "750",
+    "evening_daily": "454",
+    "midday_win_4": "0203",
+    "evening_win_4": "6498"
+  },
+  {
+    "draw_date": "2025-11-12T00:00:00.000",
+    "midday_daily": "883",
+    "evening_daily": "355",
+    "midday_win_4": "8243",
+    "evening_win_4": "4924"
+  },
+  {
+    "draw_date": "2025-11-11T00:00:00.000",
+    "midday_daily": "281",
+    "evening_daily": "201",
+    "midday_win_4": "0683",
+    "evening_win_4": "7813"
+  },
+  {
+    "draw_date": "2025-11-10T00:00:00.000",
+    "midday_daily": "184",
+    "evening_daily": "219",
+    "midday_win_4": "2384",
+    "evening_win_4": "3997"
+  },
+  {
+    "draw_date": "2025-11-09T00:00:00.000",
+    "midday_daily": "532",
+    "evening_daily": "406",
+    "midday_win_4": "7322",
+    "evening_win_4": "1486"
+  },
+  {
+    "draw_date": "2025-11-08T00:00:00.000",
+    "midday_daily": "036",
+    "evening_daily": "853",
+    "midday_win_4": "5164",
+    "evening_win_4": "2303"
+  },
+  {
+    "draw_date": "2025-11-07T00:00:00.000",
+    "midday_daily": "532",
+    "evening_daily": "608",
+    "midday_win_4": "3721",
+    "evening_win_4": "0723"
+  },
+  {
+    "draw_date": "2025-11-06T00:00:00.000",
+    "midday_daily": "475",
+    "evening_daily": "378",
+    "midday_win_4": "2110",
+    "evening_win_4": "8824"
+  },
+  {
+    "draw_date": "2025-11-05T00:00:00.000",
+    "midday_daily": "144",
+    "evening_daily": "646",
+    "midday_win_4": "0483",
+    "evening_win_4": "0302"
+  },
+  {
+    "draw_date": "2025-11-04T00:00:00.000",
+    "midday_daily": "684",
+    "evening_daily": "272",
+    "midday_win_4": "4431",
+    "evening_win_4": "1943"
+  },
+  {
+    "draw_date": "2025-11-03T00:00:00.000",
+    "midday_daily": "082",
+    "evening_daily": "897",
+    "midday_win_4": "0197",
+    "evening_win_4": "0402"
+  },
+  {
+    "draw_date": "2025-11-02T00:00:00.000",
+    "midday_daily": "805",
+    "evening_daily": "718",
+    "midday_win_4": "7597",
+    "evening_win_4": "3838"
+  },
+  {
+    "draw_date": "2025-11-01T00:00:00.000",
+    "midday_daily": "979",
+    "evening_daily": "302",
+    "midday_win_4": "1690",
+    "evening_win_4": "4480"
+  },
+  {
+    "draw_date": "2025-10-31T00:00:00.000",
+    "midday_daily": "760",
+    "evening_daily": "678",
+    "midday_win_4": "0512",
+    "evening_win_4": "4629"
+  },
+  {
+    "draw_date": "2025-10-30T00:00:00.000",
+    "midday_daily": "538",
+    "evening_daily": "564",
+    "midday_win_4": "9960",
+    "evening_win_4": "4459"
+  },
+  {
+    "draw_date": "2025-10-29T00:00:00.000",
+    "midday_daily": "760",
+    "evening_daily": "761",
+    "midday_win_4": "9154",
+    "evening_win_4": "4288"
+  },
+  {
+    "draw_date": "2025-10-28T00:00:00.000",
+    "midday_daily": "352",
+    "evening_daily": "099",
+    "midday_win_4": "1193",
+    "evening_win_4": "7269"
+  },
+  {
+    "draw_date": "2025-10-27T00:00:00.000",
+    "midday_daily": "159",
+    "evening_daily": "225",
+    "midday_win_4": "2842",
+    "evening_win_4": "1556"
+  },
+  {
+    "draw_date": "2025-10-26T00:00:00.000",
+    "midday_daily": "477",
+    "evening_daily": "404",
+    "midday_win_4": "5772",
+    "evening_win_4": "5202"
+  },
+  {
+    "draw_date": "2025-10-25T00:00:00.000",
+    "midday_daily": "672",
+    "evening_daily": "038",
+    "midday_win_4": "1004",
+    "evening_win_4": "0254"
+  },
+  {
+    "draw_date": "2025-10-24T00:00:00.000",
+    "midday_daily": "653",
+    "evening_daily": "958",
+    "midday_win_4": "9979",
+    "evening_win_4": "2310"
+  },
+  {
+    "draw_date": "2025-10-23T00:00:00.000",
+    "midday_daily": "505",
+    "evening_daily": "971",
+    "midday_win_4": "9348",
+    "evening_win_4": "9536"
+  },
+  {
+    "draw_date": "2025-10-22T00:00:00.000",
+    "midday_daily": "267",
+    "evening_daily": "304",
+    "midday_win_4": "5736",
+    "evening_win_4": "4633"
+  },
+  {
+    "draw_date": "2025-10-21T00:00:00.000",
+    "midday_daily": "060",
+    "evening_daily": "586",
+    "midday_win_4": "2574",
+    "evening_win_4": "6856"
+  },
+  {
+    "draw_date": "2025-10-20T00:00:00.000",
+    "midday_daily": "887",
+    "evening_daily": "582",
+    "midday_win_4": "5877",
+    "evening_win_4": "8831"
+  },
+  {
+    "draw_date": "2025-10-19T00:00:00.000",
+    "midday_daily": "377",
+    "evening_daily": "152",
+    "midday_win_4": "1616",
+    "evening_win_4": "0282"
+  },
+  {
+    "draw_date": "2025-10-18T00:00:00.000",
+    "midday_daily": "598",
+    "evening_daily": "992",
+    "midday_win_4": "9387",
+    "evening_win_4": "0090"
+  },
+  {
+    "draw_date": "2025-10-17T00:00:00.000",
+    "midday_daily": "531",
+    "evening_daily": "889",
+    "midday_win_4": "1850",
+    "evening_win_4": "0648"
+  },
+  {
+    "draw_date": "2025-10-16T00:00:00.000",
+    "midday_daily": "846",
+    "evening_daily": "333",
+    "midday_win_4": "9142",
+    "evening_win_4": "7584"
+  },
+  {
+    "draw_date": "2025-10-15T00:00:00.000",
+    "midday_daily": "259",
+    "evening_daily": "241",
+    "midday_win_4": "6500",
+    "evening_win_4": "6486"
+  },
+  {
+    "draw_date": "2025-10-14T00:00:00.000",
+    "midday_daily": "840",
+    "evening_daily": "523",
+    "midday_win_4": "0238",
+    "evening_win_4": "5044"
+  },
+  {
+    "draw_date": "2025-10-13T00:00:00.000",
+    "midday_daily": "448",
+    "evening_daily": "908",
+    "midday_win_4": "5242",
+    "evening_win_4": "4246"
+  },
+  {
+    "draw_date": "2025-10-12T00:00:00.000",
+    "midday_daily": "313",
+    "evening_daily": "142",
+    "midday_win_4": "1307",
+    "evening_win_4": "5692"
+  },
+  {
+    "draw_date": "2025-10-11T00:00:00.000",
+    "midday_daily": "729",
+    "evening_daily": "390",
+    "midday_win_4": "1001",
+    "evening_win_4": "9827"
+  },
+  {
+    "draw_date": "2025-10-10T00:00:00.000",
+    "midday_daily": "535",
+    "evening_daily": "838",
+    "midday_win_4": "5066",
+    "evening_win_4": "0129"
+  },
+  {
+    "draw_date": "2025-10-09T00:00:00.000",
+    "midday_daily": "608",
+    "evening_daily": "072",
+    "midday_win_4": "3611",
+    "evening_win_4": "6158"
+  },
+  {
+    "draw_date": "2025-10-08T00:00:00.000",
+    "midday_daily": "260",
+    "evening_daily": "564",
+    "midday_win_4": "3072",
+    "evening_win_4": "0494"
+  },
+  {
+    "draw_date": "2025-10-07T00:00:00.000",
+    "midday_daily": "548",
+    "evening_daily": "863",
+    "midday_win_4": "4864",
+    "evening_win_4": "9647"
+  },
+  {
+    "draw_date": "2025-10-06T00:00:00.000",
+    "midday_daily": "506",
+    "evening_daily": "762",
+    "midday_win_4": "7642",
+    "evening_win_4": "3290"
+  },
+  {
+    "draw_date": "2025-10-05T00:00:00.000",
+    "midday_daily": "995",
+    "evening_daily": "324",
+    "midday_win_4": "6114",
+    "evening_win_4": "7716"
+  },
+  {
+    "draw_date": "2025-10-04T00:00:00.000",
+    "midday_daily": "377",
+    "evening_daily": "726",
+    "midday_win_4": "2052",
+    "evening_win_4": "1644"
+  },
+  {
+    "draw_date": "2025-10-03T00:00:00.000",
+    "midday_daily": "768",
+    "evening_daily": "036",
+    "midday_win_4": "3568",
+    "evening_win_4": "6454"
+  },
+  {
+    "draw_date": "2025-10-02T00:00:00.000",
+    "midday_daily": "321",
+    "evening_daily": "597",
+    "midday_win_4": "2846",
+    "evening_win_4": "6933"
+  },
+  {
+    "draw_date": "2025-10-01T00:00:00.000",
+    "midday_daily": "383",
+    "evening_daily": "822",
+    "midday_win_4": "5741",
+    "evening_win_4": "9928"
+  },
+  {
+    "draw_date": "2025-09-30T00:00:00.000",
+    "midday_daily": "837",
+    "evening_daily": "601",
+    "midday_win_4": "8852",
+    "evening_win_4": "2114"
+  },
+  {
+    "draw_date": "2025-09-29T00:00:00.000",
+    "midday_daily": "188",
+    "evening_daily": "291",
+    "midday_win_4": "7466",
+    "evening_win_4": "5386"
+  },
+  {
+    "draw_date": "2025-09-28T00:00:00.000",
+    "midday_daily": "367",
+    "evening_daily": "084",
+    "midday_win_4": "3447",
+    "evening_win_4": "1950"
+  },
+  {
+    "draw_date": "2025-09-27T00:00:00.000",
+    "midday_daily": "902",
+    "evening_daily": "106",
+    "midday_win_4": "5734",
+    "evening_win_4": "9986"
+  },
+  {
+    "draw_date": "2025-09-26T00:00:00.000",
+    "midday_daily": "288",
+    "evening_daily": "723",
+    "midday_win_4": "2286",
+    "evening_win_4": "0570"
+  },
+  {
+    "draw_date": "2025-09-25T00:00:00.000",
+    "midday_daily": "898",
+    "evening_daily": "152",
+    "midday_win_4": "6727",
+    "evening_win_4": "0144"
+  },
+  {
+    "draw_date": "2025-09-24T00:00:00.000",
+    "midday_daily": "412",
+    "evening_daily": "088",
+    "midday_win_4": "4797",
+    "evening_win_4": "7821"
+  },
+  {
+    "draw_date": "2025-09-23T00:00:00.000",
+    "midday_daily": "710",
+    "evening_daily": "994",
+    "midday_win_4": "8245",
+    "evening_win_4": "2980"
+  },
+  {
+    "draw_date": "2025-09-22T00:00:00.000",
+    "midday_daily": "862",
+    "evening_daily": "264",
+    "midday_win_4": "7386",
+    "evening_win_4": "9037"
+  },
+  {
+    "draw_date": "2025-09-21T00:00:00.000",
+    "midday_daily": "790",
+    "evening_daily": "638",
+    "midday_win_4": "4036",
+    "evening_win_4": "3969"
+  },
+  {
+    "draw_date": "2025-09-20T00:00:00.000",
+    "midday_daily": "531",
+    "evening_daily": "644",
+    "midday_win_4": "8732",
+    "evening_win_4": "4292"
+  },
+  {
+    "draw_date": "2025-09-19T00:00:00.000",
+    "midday_daily": "248",
+    "evening_daily": "389",
+    "midday_win_4": "7699",
+    "evening_win_4": "1061"
+  },
+  {
+    "draw_date": "2025-09-18T00:00:00.000",
+    "midday_daily": "896",
+    "evening_daily": "493",
+    "midday_win_4": "0373",
+    "evening_win_4": "9897"
+  },
+  {
+    "draw_date": "2025-09-17T00:00:00.000",
+    "midday_daily": "779",
+    "evening_daily": "311",
+    "midday_win_4": "0639",
+    "evening_win_4": "3164"
+  },
+  {
+    "draw_date": "2025-09-16T00:00:00.000",
+    "midday_daily": "351",
+    "evening_daily": "426",
+    "midday_win_4": "0512",
+    "evening_win_4": "6702"
+  },
+  {
+    "draw_date": "2025-09-15T00:00:00.000",
+    "midday_daily": "154",
+    "evening_daily": "285",
+    "midday_win_4": "7863",
+    "evening_win_4": "3481"
+  },
+  {
+    "draw_date": "2025-09-14T00:00:00.000",
+    "midday_daily": "569",
+    "evening_daily": "830",
+    "midday_win_4": "3728",
+    "evening_win_4": "1559"
+  },
+  {
+    "draw_date": "2025-09-13T00:00:00.000",
+    "midday_daily": "242",
+    "evening_daily": "109",
+    "midday_win_4": "6011",
+    "evening_win_4": "8424"
+  },
+  {
+    "draw_date": "2025-09-12T00:00:00.000",
+    "midday_daily": "396",
+    "evening_daily": "503",
+    "midday_win_4": "0040",
+    "evening_win_4": "8553"
+  },
+  {
+    "draw_date": "2025-09-11T00:00:00.000",
+    "midday_daily": "455",
+    "evening_daily": "262",
+    "midday_win_4": "9065",
+    "evening_win_4": "3457"
+  },
+  {
+    "draw_date": "2025-09-10T00:00:00.000",
+    "midday_daily": "039",
+    "evening_daily": "306",
+    "midday_win_4": "1740",
+    "evening_win_4": "6060"
+  },
+  {
+    "draw_date": "2025-09-09T00:00:00.000",
+    "midday_daily": "626",
+    "evening_daily": "508",
+    "midday_win_4": "5867",
+    "evening_win_4": "1070"
+  },
+  {
+    "draw_date": "2025-09-08T00:00:00.000",
+    "midday_daily": "513",
+    "evening_daily": "161",
+    "midday_win_4": "6378",
+    "evening_win_4": "7573"
+  },
+  {
+    "draw_date": "2025-09-07T00:00:00.000",
+    "midday_daily": "668",
+    "evening_daily": "229",
+    "midday_win_4": "2488",
+    "evening_win_4": "7791"
+  },
+  {
+    "draw_date": "2025-09-06T00:00:00.000",
+    "midday_daily": "144",
+    "evening_daily": "729",
+    "midday_win_4": "2384",
+    "evening_win_4": "6117"
+  },
+  {
+    "draw_date": "2025-09-05T00:00:00.000",
+    "midday_daily": "206",
+    "evening_daily": "659",
+    "midday_win_4": "8518",
+    "evening_win_4": "2106"
+  },
+  {
+    "draw_date": "2025-09-04T00:00:00.000",
+    "midday_daily": "865",
+    "evening_daily": "101",
+    "midday_win_4": "9638",
+    "evening_win_4": "6959"
+  },
+  {
+    "draw_date": "2025-09-03T00:00:00.000",
+    "midday_daily": "615",
+    "evening_daily": "899",
+    "midday_win_4": "7950",
+    "evening_win_4": "3403"
+  },
+  {
+    "draw_date": "2025-09-02T00:00:00.000",
+    "midday_daily": "781",
+    "evening_daily": "941",
+    "midday_win_4": "8984",
+    "evening_win_4": "5443"
+  },
+  {
+    "draw_date": "2025-09-01T00:00:00.000",
+    "midday_daily": "126",
+    "evening_daily": "565",
+    "midday_win_4": "9387",
+    "evening_win_4": "0303"
+  },
+  {
+    "draw_date": "2025-08-31T00:00:00.000",
+    "midday_daily": "045",
+    "evening_daily": "308",
+    "midday_win_4": "4227",
+    "evening_win_4": "3869"
+  },
+  {
+    "draw_date": "2025-08-30T00:00:00.000",
+    "midday_daily": "363",
+    "evening_daily": "937",
+    "midday_win_4": "1191",
+    "evening_win_4": "8746"
+  },
+  {
+    "draw_date": "2025-08-29T00:00:00.000",
+    "midday_daily": "199",
+    "evening_daily": "677",
+    "midday_win_4": "6646",
+    "evening_win_4": "1305"
+  },
+  {
+    "draw_date": "2025-08-28T00:00:00.000",
+    "midday_daily": "274",
+    "evening_daily": "431",
+    "midday_win_4": "7328",
+    "evening_win_4": "4564"
+  },
+  {
+    "draw_date": "2025-08-27T00:00:00.000",
+    "midday_daily": "017",
+    "evening_daily": "487",
+    "midday_win_4": "3408",
+    "evening_win_4": "2131"
+  },
+  {
+    "draw_date": "2025-08-26T00:00:00.000",
+    "midday_daily": "318",
+    "evening_daily": "833",
+    "midday_win_4": "3420",
+    "evening_win_4": "2180"
+  },
+  {
+    "draw_date": "2025-08-25T00:00:00.000",
+    "midday_daily": "213",
+    "evening_daily": "043",
+    "midday_win_4": "2284",
+    "evening_win_4": "1984"
+  },
+  {
+    "draw_date": "2025-08-24T00:00:00.000",
+    "midday_daily": "905",
+    "evening_daily": "061",
+    "midday_win_4": "7648",
+    "evening_win_4": "8527"
+  },
+  {
+    "draw_date": "2025-08-23T00:00:00.000",
+    "midday_daily": "769",
+    "evening_daily": "500",
+    "midday_win_4": "7217",
+    "evening_win_4": "5539"
+  },
+  {
+    "draw_date": "2025-08-22T00:00:00.000",
+    "midday_daily": "018",
+    "evening_daily": "008",
+    "midday_win_4": "9820",
+    "evening_win_4": "2468"
+  },
+  {
+    "draw_date": "2025-08-21T00:00:00.000",
+    "midday_daily": "318",
+    "evening_daily": "892",
+    "midday_win_4": "2579",
+    "evening_win_4": "6538"
+  },
+  {
+    "draw_date": "2025-08-20T00:00:00.000",
+    "midday_daily": "904",
+    "evening_daily": "606",
+    "midday_win_4": "6286",
+    "evening_win_4": "3184"
+  },
+  {
+    "draw_date": "2025-08-19T00:00:00.000",
+    "midday_daily": "330",
+    "evening_daily": "117",
+    "midday_win_4": "7310",
+    "evening_win_4": "6689"
+  },
+  {
+    "draw_date": "2025-08-18T00:00:00.000",
+    "midday_daily": "517",
+    "evening_daily": "630",
+    "midday_win_4": "2770",
+    "evening_win_4": "5712"
+  },
+  {
+    "draw_date": "2025-08-17T00:00:00.000",
+    "midday_daily": "491",
+    "evening_daily": "336",
+    "midday_win_4": "2416",
+    "evening_win_4": "9724"
+  },
+  {
+    "draw_date": "2025-08-16T00:00:00.000",
+    "midday_daily": "204",
+    "evening_daily": "602",
+    "midday_win_4": "0098",
+    "evening_win_4": "0905"
+  },
+  {
+    "draw_date": "2025-08-15T00:00:00.000",
+    "midday_daily": "914",
+    "evening_daily": "672",
+    "midday_win_4": "8798",
+    "evening_win_4": "4372"
+  },
+  {
+    "draw_date": "2025-08-14T00:00:00.000",
+    "midday_daily": "813",
+    "evening_daily": "382",
+    "midday_win_4": "8419",
+    "evening_win_4": "6543"
+  },
+  {
+    "draw_date": "2025-08-13T00:00:00.000",
+    "midday_daily": "530",
+    "evening_daily": "171",
+    "midday_win_4": "2581",
+    "evening_win_4": "7915"
+  },
+  {
+    "draw_date": "2025-08-12T00:00:00.000",
+    "midday_daily": "642",
+    "evening_daily": "836",
+    "midday_win_4": "1390",
+    "evening_win_4": "3869"
+  },
+  {
+    "draw_date": "2025-08-11T00:00:00.000",
+    "midday_daily": "443",
+    "evening_daily": "111",
+    "midday_win_4": "9688",
+    "evening_win_4": "2449"
+  },
+  {
+    "draw_date": "2025-08-10T00:00:00.000",
+    "midday_daily": "897",
+    "evening_daily": "481",
+    "midday_win_4": "2909",
+    "evening_win_4": "5778"
+  },
+  {
+    "draw_date": "2025-08-09T00:00:00.000",
+    "midday_daily": "186",
+    "evening_daily": "318",
+    "midday_win_4": "1093",
+    "evening_win_4": "1564"
+  },
+  {
+    "draw_date": "2025-08-08T00:00:00.000",
+    "midday_daily": "263",
+    "evening_daily": "627",
+    "midday_win_4": "5160",
+    "evening_win_4": "0076"
+  },
+  {
+    "draw_date": "2025-08-07T00:00:00.000",
+    "midday_daily": "624",
+    "evening_daily": "909",
+    "midday_win_4": "5281",
+    "evening_win_4": "3272"
+  },
+  {
+    "draw_date": "2025-08-06T00:00:00.000",
+    "midday_daily": "505",
+    "evening_daily": "204",
+    "midday_win_4": "7460",
+    "evening_win_4": "1520"
+  },
+  {
+    "draw_date": "2025-08-05T00:00:00.000",
+    "midday_daily": "992",
+    "evening_daily": "079",
+    "midday_win_4": "0845",
+    "evening_win_4": "8791"
+  },
+  {
+    "draw_date": "2025-08-04T00:00:00.000",
+    "midday_daily": "239",
+    "evening_daily": "386",
+    "midday_win_4": "7073",
+    "evening_win_4": "8122"
+  },
+  {
+    "draw_date": "2025-08-03T00:00:00.000",
+    "midday_daily": "075",
+    "evening_daily": "709",
+    "midday_win_4": "3369",
+    "evening_win_4": "4859"
+  },
+  {
+    "draw_date": "2025-08-02T00:00:00.000",
+    "midday_daily": "515",
+    "evening_daily": "091",
+    "midday_win_4": "0299",
+    "evening_win_4": "9840"
+  },
+  {
+    "draw_date": "2025-08-01T00:00:00.000",
+    "midday_daily": "421",
+    "evening_daily": "763",
+    "midday_win_4": "5630",
+    "evening_win_4": "3942"
+  },
+  {
+    "draw_date": "2025-07-31T00:00:00.000",
+    "midday_daily": "915",
+    "evening_daily": "246",
+    "midday_win_4": "1872",
+    "evening_win_4": "8873"
+  },
+  {
+    "draw_date": "2025-07-30T00:00:00.000",
+    "midday_daily": "463",
+    "evening_daily": "834",
+    "midday_win_4": "0975",
+    "evening_win_4": "4643"
+  },
+  {
+    "draw_date": "2025-07-29T00:00:00.000",
+    "midday_daily": "477",
+    "evening_daily": "527",
+    "midday_win_4": "7991",
+    "evening_win_4": "9025"
+  },
+  {
+    "draw_date": "2025-07-28T00:00:00.000",
+    "midday_daily": "138",
+    "evening_daily": "915",
+    "midday_win_4": "5152",
+    "evening_win_4": "8924"
+  },
+  {
+    "draw_date": "2025-07-27T00:00:00.000",
+    "midday_daily": "028",
+    "evening_daily": "790",
+    "midday_win_4": "1649",
+    "evening_win_4": "1765"
+  },
+  {
+    "draw_date": "2025-07-26T00:00:00.000",
+    "midday_daily": "188",
+    "evening_daily": "420",
+    "midday_win_4": "4253",
+    "evening_win_4": "7084"
+  },
+  {
+    "draw_date": "2025-07-25T00:00:00.000",
+    "midday_daily": "286",
+    "evening_daily": "882",
+    "midday_win_4": "1037",
+    "evening_win_4": "1001"
+  },
+  {
+    "draw_date": "2025-07-24T00:00:00.000",
+    "midday_daily": "143",
+    "evening_daily": "443",
+    "midday_win_4": "6389",
+    "evening_win_4": "9828"
+  },
+  {
+    "draw_date": "2025-07-23T00:00:00.000",
+    "midday_daily": "765",
+    "evening_daily": "812",
+    "midday_win_4": "8474",
+    "evening_win_4": "0048"
+  },
+  {
+    "draw_date": "2025-07-22T00:00:00.000",
+    "midday_daily": "939",
+    "evening_daily": "799",
+    "midday_win_4": "6275",
+    "evening_win_4": "4323"
+  },
+  {
+    "draw_date": "2025-07-21T00:00:00.000",
+    "midday_daily": "912",
+    "evening_daily": "558",
+    "midday_win_4": "1658",
+    "evening_win_4": "3098"
+  },
+  {
+    "draw_date": "2025-07-20T00:00:00.000",
+    "midday_daily": "840",
+    "evening_daily": "783",
+    "midday_win_4": "2149",
+    "evening_win_4": "5805"
+  },
+  {
+    "draw_date": "2025-07-19T00:00:00.000",
+    "midday_daily": "094",
+    "evening_daily": "242",
+    "midday_win_4": "1930",
+    "evening_win_4": "8440"
+  },
+  {
+    "draw_date": "2025-07-18T00:00:00.000",
+    "midday_daily": "484",
+    "evening_daily": "002",
+    "midday_win_4": "3715",
+    "evening_win_4": "1173"
+  },
+  {
+    "draw_date": "2025-07-17T00:00:00.000",
+    "midday_daily": "503",
+    "evening_daily": "647",
+    "midday_win_4": "5867",
+    "evening_win_4": "1939"
+  },
+  {
+    "draw_date": "2025-07-16T00:00:00.000",
+    "midday_daily": "957",
+    "evening_daily": "398",
+    "midday_win_4": "0981",
+    "evening_win_4": "8927"
+  },
+  {
+    "draw_date": "2025-07-15T00:00:00.000",
+    "midday_daily": "403",
+    "evening_daily": "423",
+    "midday_win_4": "0947",
+    "evening_win_4": "3903"
+  },
+  {
+    "draw_date": "2025-07-14T00:00:00.000",
+    "midday_daily": "112",
+    "evening_daily": "990",
+    "midday_win_4": "8582",
+    "evening_win_4": "0643"
+  },
+  {
+    "draw_date": "2025-07-13T00:00:00.000",
+    "midday_daily": "706",
+    "evening_daily": "547",
+    "midday_win_4": "4290",
+    "evening_win_4": "2402"
+  },
+  {
+    "draw_date": "2025-07-12T00:00:00.000",
+    "midday_daily": "072",
+    "evening_daily": "367",
+    "midday_win_4": "5195",
+    "evening_win_4": "4337"
+  },
+  {
+    "draw_date": "2025-07-11T00:00:00.000",
+    "midday_daily": "171",
+    "evening_daily": "383",
+    "midday_win_4": "4106",
+    "evening_win_4": "8579"
+  },
+  {
+    "draw_date": "2025-07-10T00:00:00.000",
+    "midday_daily": "617",
+    "evening_daily": "369",
+    "midday_win_4": "4634",
+    "evening_win_4": "4589"
+  },
+  {
+    "draw_date": "2025-07-09T00:00:00.000",
+    "midday_daily": "470",
+    "evening_daily": "277",
+    "midday_win_4": "3164",
+    "evening_win_4": "4338"
+  },
+  {
+    "draw_date": "2025-07-08T00:00:00.000",
+    "midday_daily": "085",
+    "evening_daily": "042",
+    "midday_win_4": "6622",
+    "evening_win_4": "9830"
+  },
+  {
+    "draw_date": "2025-07-07T00:00:00.000",
+    "midday_daily": "296",
+    "evening_daily": "471",
+    "midday_win_4": "4609",
+    "evening_win_4": "2850"
+  },
+  {
+    "draw_date": "2025-07-06T00:00:00.000",
+    "midday_daily": "932",
+    "evening_daily": "321",
+    "midday_win_4": "6122",
+    "evening_win_4": "8299"
+  },
+  {
+    "draw_date": "2025-07-05T00:00:00.000",
+    "midday_daily": "689",
+    "evening_daily": "746",
+    "midday_win_4": "1002",
+    "evening_win_4": "3342"
+  },
+  {
+    "draw_date": "2025-07-04T00:00:00.000",
+    "midday_daily": "569",
+    "evening_daily": "965",
+    "midday_win_4": "1183",
+    "evening_win_4": "3333"
+  },
+  {
+    "draw_date": "2025-07-03T00:00:00.000",
+    "midday_daily": "776",
+    "evening_daily": "562",
+    "midday_win_4": "1558",
+    "evening_win_4": "5249"
+  },
+  {
+    "draw_date": "2025-07-02T00:00:00.000",
+    "midday_daily": "483",
+    "evening_daily": "934",
+    "midday_win_4": "0015",
+    "evening_win_4": "5408"
+  },
+  {
+    "draw_date": "2025-07-01T00:00:00.000",
+    "midday_daily": "805",
+    "evening_daily": "946",
+    "midday_win_4": "5845",
+    "evening_win_4": "3833"
+  },
+  {
+    "draw_date": "2025-06-30T00:00:00.000",
+    "midday_daily": "423",
+    "evening_daily": "784",
+    "midday_win_4": "4548",
+    "evening_win_4": "1761"
+  },
+  {
+    "draw_date": "2025-06-29T00:00:00.000",
+    "midday_daily": "534",
+    "evening_daily": "467",
+    "midday_win_4": "2679",
+    "evening_win_4": "0781"
+  },
+  {
+    "draw_date": "2025-06-28T00:00:00.000",
+    "midday_daily": "454",
+    "evening_daily": "825",
+    "midday_win_4": "6473",
+    "evening_win_4": "6470"
+  },
+  {
+    "draw_date": "2025-06-27T00:00:00.000",
+    "midday_daily": "076",
+    "evening_daily": "144",
+    "midday_win_4": "7087",
+    "evening_win_4": "0780"
+  },
+  {
+    "draw_date": "2025-06-26T00:00:00.000",
+    "midday_daily": "142",
+    "evening_daily": "924",
+    "midday_win_4": "1609",
+    "evening_win_4": "2950"
+  },
+  {
+    "draw_date": "2025-06-25T00:00:00.000",
+    "midday_daily": "542",
+    "evening_daily": "449",
+    "midday_win_4": "1725",
+    "evening_win_4": "8470"
+  },
+  {
+    "draw_date": "2025-06-24T00:00:00.000",
+    "midday_daily": "885",
+    "evening_daily": "587",
+    "midday_win_4": "2464",
+    "evening_win_4": "2057"
+  },
+  {
+    "draw_date": "2025-06-23T00:00:00.000",
+    "midday_daily": "638",
+    "evening_daily": "767",
+    "midday_win_4": "0501",
+    "evening_win_4": "4682"
+  },
+  {
+    "draw_date": "2025-06-22T00:00:00.000",
+    "midday_daily": "202",
+    "evening_daily": "968",
+    "midday_win_4": "1457",
+    "evening_win_4": "0379"
+  },
+  {
+    "draw_date": "2025-06-21T00:00:00.000",
+    "midday_daily": "802",
+    "evening_daily": "602",
+    "midday_win_4": "3599",
+    "evening_win_4": "9700"
+  },
+  {
+    "draw_date": "2025-06-20T00:00:00.000",
+    "midday_daily": "573",
+    "evening_daily": "308",
+    "midday_win_4": "8189",
+    "evening_win_4": "0209"
+  },
+  {
+    "draw_date": "2025-06-19T00:00:00.000",
+    "midday_daily": "255",
+    "evening_daily": "520",
+    "midday_win_4": "2140",
+    "evening_win_4": "6454"
+  },
+  {
+    "draw_date": "2025-06-18T00:00:00.000",
+    "midday_daily": "878",
+    "evening_daily": "610",
+    "midday_win_4": "7193",
+    "evening_win_4": "0260"
+  },
+  {
+    "draw_date": "2025-06-17T00:00:00.000",
+    "midday_daily": "211",
+    "evening_daily": "680",
+    "midday_win_4": "7660",
+    "evening_win_4": "9150"
+  },
+  {
+    "draw_date": "2025-06-16T00:00:00.000",
+    "midday_daily": "984",
+    "evening_daily": "134",
+    "midday_win_4": "3415",
+    "evening_win_4": "3041"
+  },
+  {
+    "draw_date": "2025-06-15T00:00:00.000",
+    "midday_daily": "019",
+    "evening_daily": "192",
+    "midday_win_4": "4792",
+    "evening_win_4": "8851"
+  },
+  {
+    "draw_date": "2025-06-14T00:00:00.000",
+    "midday_daily": "528",
+    "evening_daily": "862",
+    "midday_win_4": "1151",
+    "evening_win_4": "3549"
+  },
+  {
+    "draw_date": "2025-06-13T00:00:00.000",
+    "midday_daily": "005",
+    "evening_daily": "190",
+    "midday_win_4": "0903",
+    "evening_win_4": "3446"
+  },
+  {
+    "draw_date": "2025-06-12T00:00:00.000",
+    "midday_daily": "866",
+    "evening_daily": "723",
+    "midday_win_4": "6967",
+    "evening_win_4": "0509"
+  },
+  {
+    "draw_date": "2025-06-11T00:00:00.000",
+    "midday_daily": "946",
+    "evening_daily": "743",
+    "midday_win_4": "8259",
+    "evening_win_4": "7643"
+  },
+  {
+    "draw_date": "2025-06-10T00:00:00.000",
+    "midday_daily": "749",
+    "evening_daily": "746",
+    "midday_win_4": "5236",
+    "evening_win_4": "0021"
+  },
+  {
+    "draw_date": "2025-06-09T00:00:00.000",
+    "midday_daily": "920",
+    "evening_daily": "301",
+    "midday_win_4": "3315",
+    "evening_win_4": "3357"
+  },
+  {
+    "draw_date": "2025-06-08T00:00:00.000",
+    "midday_daily": "746",
+    "evening_daily": "306",
+    "midday_win_4": "0305",
+    "evening_win_4": "9515"
+  },
+  {
+    "draw_date": "2025-06-07T00:00:00.000",
+    "midday_daily": "802",
+    "evening_daily": "299",
+    "midday_win_4": "2782",
+    "evening_win_4": "4093"
+  },
+  {
+    "draw_date": "2025-06-06T00:00:00.000",
+    "midday_daily": "647",
+    "evening_daily": "705",
+    "midday_win_4": "0276",
+    "evening_win_4": "7532"
+  },
+  {
+    "draw_date": "2025-06-05T00:00:00.000",
+    "midday_daily": "904",
+    "evening_daily": "335",
+    "midday_win_4": "7823",
+    "evening_win_4": "7738"
+  },
+  {
+    "draw_date": "2025-06-04T00:00:00.000",
+    "midday_daily": "592",
+    "evening_daily": "371",
+    "midday_win_4": "1411",
+    "evening_win_4": "4759"
+  },
+  {
+    "draw_date": "2025-06-03T00:00:00.000",
+    "midday_daily": "421",
+    "evening_daily": "479",
+    "midday_win_4": "7547",
+    "evening_win_4": "7797"
+  },
+  {
+    "draw_date": "2025-06-02T00:00:00.000",
+    "midday_daily": "936",
+    "evening_daily": "624",
+    "midday_win_4": "3212",
+    "evening_win_4": "3125"
+  },
+  {
+    "draw_date": "2025-06-01T00:00:00.000",
+    "midday_daily": "415",
+    "evening_daily": "772",
+    "midday_win_4": "2995",
+    "evening_win_4": "0285"
+  },
+  {
+    "draw_date": "2025-05-31T00:00:00.000",
+    "midday_daily": "542",
+    "evening_daily": "872",
+    "midday_win_4": "5020",
+    "evening_win_4": "5194"
+  },
+  {
+    "draw_date": "2025-05-30T00:00:00.000",
+    "midday_daily": "875",
+    "evening_daily": "088",
+    "midday_win_4": "8480",
+    "evening_win_4": "5198"
+  },
+  {
+    "draw_date": "2025-05-29T00:00:00.000",
+    "midday_daily": "543",
+    "evening_daily": "150",
+    "midday_win_4": "3966",
+    "evening_win_4": "9012"
+  },
+  {
+    "draw_date": "2025-05-28T00:00:00.000",
+    "midday_daily": "323",
+    "evening_daily": "468",
+    "midday_win_4": "3931",
+    "evening_win_4": "8763"
+  },
+  {
+    "draw_date": "2025-05-27T00:00:00.000",
+    "midday_daily": "642",
+    "evening_daily": "297",
+    "midday_win_4": "8175",
+    "evening_win_4": "5934"
+  },
+  {
+    "draw_date": "2025-05-26T00:00:00.000",
+    "midday_daily": "441",
+    "evening_daily": "505",
+    "midday_win_4": "4411",
+    "evening_win_4": "5310"
+  },
+  {
+    "draw_date": "2025-05-25T00:00:00.000",
+    "midday_daily": "834",
+    "evening_daily": "912",
+    "midday_win_4": "5225",
+    "evening_win_4": "5020"
+  },
+  {
+    "draw_date": "2025-05-24T00:00:00.000",
+    "midday_daily": "267",
+    "evening_daily": "669",
+    "midday_win_4": "5292",
+    "evening_win_4": "7971"
+  },
+  {
+    "draw_date": "2025-05-23T00:00:00.000",
+    "midday_daily": "870",
+    "evening_daily": "558",
+    "midday_win_4": "0659",
+    "evening_win_4": "7753"
+  },
+  {
+    "draw_date": "2025-05-22T00:00:00.000",
+    "midday_daily": "504",
+    "evening_daily": "207",
+    "midday_win_4": "4373",
+    "evening_win_4": "1601"
+  },
+  {
+    "draw_date": "2025-05-21T00:00:00.000",
+    "midday_daily": "715",
+    "evening_daily": "964",
+    "midday_win_4": "0317",
+    "evening_win_4": "5425"
+  },
+  {
+    "draw_date": "2025-05-20T00:00:00.000",
+    "midday_daily": "378",
+    "evening_daily": "740",
+    "midday_win_4": "8381",
+    "evening_win_4": "7657"
+  },
+  {
+    "draw_date": "2025-05-19T00:00:00.000",
+    "midday_daily": "188",
+    "evening_daily": "931",
+    "midday_win_4": "2905",
+    "evening_win_4": "8752"
+  },
+  {
+    "draw_date": "2025-05-18T00:00:00.000",
+    "midday_daily": "152",
+    "evening_daily": "582",
+    "midday_win_4": "8630",
+    "evening_win_4": "3871"
+  },
+  {
+    "draw_date": "2025-05-17T00:00:00.000",
+    "midday_daily": "942",
+    "evening_daily": "022",
+    "midday_win_4": "8989",
+    "evening_win_4": "4851"
+  },
+  {
+    "draw_date": "2025-05-16T00:00:00.000",
+    "midday_daily": "682",
+    "evening_daily": "225",
+    "midday_win_4": "4851",
+    "evening_win_4": "4386"
+  },
+  {
+    "draw_date": "2025-05-15T00:00:00.000",
+    "midday_daily": "858",
+    "evening_daily": "617",
+    "midday_win_4": "7461",
+    "evening_win_4": "1875"
+  },
+  {
+    "draw_date": "2025-05-14T00:00:00.000",
+    "midday_daily": "879",
+    "evening_daily": "612",
+    "midday_win_4": "8887",
+    "evening_win_4": "5146"
+  },
+  {
+    "draw_date": "2025-05-13T00:00:00.000",
+    "midday_daily": "034",
+    "evening_daily": "793",
+    "midday_win_4": "2086",
+    "evening_win_4": "9567"
+  },
+  {
+    "draw_date": "2025-05-12T00:00:00.000",
+    "midday_daily": "902",
+    "evening_daily": "868",
+    "midday_win_4": "4617",
+    "evening_win_4": "3867"
+  },
+  {
+    "draw_date": "2025-05-11T00:00:00.000",
+    "midday_daily": "429",
+    "evening_daily": "611",
+    "midday_win_4": "8777",
+    "evening_win_4": "0222"
+  },
+  {
+    "draw_date": "2025-05-10T00:00:00.000",
+    "midday_daily": "310",
+    "evening_daily": "590",
+    "midday_win_4": "6572",
+    "evening_win_4": "0907"
+  },
+  {
+    "draw_date": "2025-05-09T00:00:00.000",
+    "midday_daily": "079",
+    "evening_daily": "551",
+    "midday_win_4": "6332",
+    "evening_win_4": "2541"
+  },
+  {
+    "draw_date": "2025-05-08T00:00:00.000",
+    "midday_daily": "557",
+    "evening_daily": "087",
+    "midday_win_4": "9378",
+    "evening_win_4": "7780"
+  },
+  {
+    "draw_date": "2025-05-07T00:00:00.000",
+    "midday_daily": "130",
+    "evening_daily": "120",
+    "midday_win_4": "9742",
+    "evening_win_4": "4865"
+  },
+  {
+    "draw_date": "2025-05-06T00:00:00.000",
+    "midday_daily": "501",
+    "evening_daily": "350",
+    "midday_win_4": "6748",
+    "evening_win_4": "1410"
+  },
+  {
+    "draw_date": "2025-05-05T00:00:00.000",
+    "midday_daily": "655",
+    "evening_daily": "752",
+    "midday_win_4": "4212",
+    "evening_win_4": "1170"
+  },
+  {
+    "draw_date": "2025-05-04T00:00:00.000",
+    "midday_daily": "563",
+    "evening_daily": "894",
+    "midday_win_4": "5559",
+    "evening_win_4": "7688"
+  },
+  {
+    "draw_date": "2025-05-03T00:00:00.000",
+    "midday_daily": "768",
+    "evening_daily": "625",
+    "midday_win_4": "5421",
+    "evening_win_4": "9079"
   }
 ]

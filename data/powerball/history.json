@@ -1,5 +1,11 @@
 [
   {
+    "draw_date": "2026-12-23T00:00:00.000",
+    "winning_numbers": "31 41 46 55 64 19",
+    "multiplier": "2",
+    "double_play_winning_numbers": "18 20 31 39 56 03"
+  },
+  {
     "draw_date": "2026-12-21T00:00:00.000",
     "winning_numbers": "03 06 10 28 52 08",
     "multiplier": "10",
@@ -585,5 +591,2500 @@
     "draw_date": "2026-05-04T00:00:00.000",
     "winning_numbers": "30 36 42 60 63 13",
     "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-05-02T00:00:00.000",
+    "winning_numbers": "25 37 42 52 65 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-04-29T00:00:00.000",
+    "winning_numbers": "03 19 35 51 67 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-04-27T00:00:00.000",
+    "winning_numbers": "18 31 33 36 62 03",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-04-25T00:00:00.000",
+    "winning_numbers": "04 30 36 52 57 02",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-04-22T00:00:00.000",
+    "winning_numbers": "24 29 32 49 63 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-04-20T00:00:00.000",
+    "winning_numbers": "09 17 36 47 64 26",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-04-18T00:00:00.000",
+    "winning_numbers": "24 25 39 46 61 01",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2026-04-15T00:00:00.000",
+    "winning_numbers": "13 21 27 43 45 26",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2026-04-13T00:00:00.000",
+    "winning_numbers": "38 43 59 63 64 15",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-04-11T00:00:00.000",
+    "winning_numbers": "06 47 49 53 60 06",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-04-08T00:00:00.000",
+    "winning_numbers": "03 16 17 42 52 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-04-06T00:00:00.000",
+    "winning_numbers": "07 24 37 42 57 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-04-04T00:00:00.000",
+    "winning_numbers": "03 06 13 41 65 01",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2026-04-01T00:00:00.000",
+    "winning_numbers": "04 10 11 52 64 24",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-03-30T00:00:00.000",
+    "winning_numbers": "07 11 31 41 57 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-03-28T00:00:00.000",
+    "winning_numbers": "11 42 43 59 61 25",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2026-03-25T00:00:00.000",
+    "winning_numbers": "07 21 55 56 64 26",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2026-03-23T00:00:00.000",
+    "winning_numbers": "12 18 47 56 63 01",
+    "multiplier": "10"
+  },
+  {
+    "draw_date": "2026-03-21T00:00:00.000",
+    "winning_numbers": "12 28 36 41 59 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-03-18T00:00:00.000",
+    "winning_numbers": "14 18 19 21 69 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-03-16T00:00:00.000",
+    "winning_numbers": "07 10 20 47 52 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-03-14T00:00:00.000",
+    "winning_numbers": "09 30 42 50 52 21",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-03-11T00:00:00.000",
+    "winning_numbers": "03 06 55 58 63 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-03-09T00:00:00.000",
+    "winning_numbers": "22 23 28 36 54 13",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-03-07T00:00:00.000",
+    "winning_numbers": "17 18 30 50 68 24",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-03-04T00:00:00.000",
+    "winning_numbers": "07 14 42 47 56 06",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2026-03-02T00:00:00.000",
+    "winning_numbers": "02 17 18 38 62 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-02-28T00:00:00.000",
+    "winning_numbers": "06 20 35 54 65 10",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2026-02-25T00:00:00.000",
+    "winning_numbers": "50 52 54 56 64 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-02-23T00:00:00.000",
+    "winning_numbers": "05 11 23 29 47 06",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-02-21T00:00:00.000",
+    "winning_numbers": "27 28 36 48 49 21",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2026-02-18T00:00:00.000",
+    "winning_numbers": "09 33 52 64 66 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-02-16T00:00:00.000",
+    "winning_numbers": "16 18 19 56 58 06",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-02-14T00:00:00.000",
+    "winning_numbers": "23 43 58 60 64 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-02-11T00:00:00.000",
+    "winning_numbers": "06 20 33 40 48 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-02-09T00:00:00.000",
+    "winning_numbers": "06 19 22 28 48 24",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2026-02-07T00:00:00.000",
+    "winning_numbers": "25 36 42 51 58 06",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-02-04T00:00:00.000",
+    "winning_numbers": "27 29 30 37 58 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-02-02T00:00:00.000",
+    "winning_numbers": "03 08 31 60 65 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-01-31T00:00:00.000",
+    "winning_numbers": "02 08 14 40 63 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-01-28T00:00:00.000",
+    "winning_numbers": "21 35 40 46 68 11",
+    "multiplier": "10"
+  },
+  {
+    "draw_date": "2026-01-26T00:00:00.000",
+    "winning_numbers": "21 31 51 60 63 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-01-24T00:00:00.000",
+    "winning_numbers": "02 16 35 61 63 05",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-01-21T00:00:00.000",
+    "winning_numbers": "11 26 27 53 55 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-01-19T00:00:00.000",
+    "winning_numbers": "05 28 34 37 55 17",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-01-17T00:00:00.000",
+    "winning_numbers": "05 08 27 49 57 14",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2026-01-14T00:00:00.000",
+    "winning_numbers": "06 24 39 43 51 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-01-12T00:00:00.000",
+    "winning_numbers": "05 27 45 56 59 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-01-10T00:00:00.000",
+    "winning_numbers": "05 19 21 28 64 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2026-01-07T00:00:00.000",
+    "winning_numbers": "15 28 57 58 63 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-01-05T00:00:00.000",
+    "winning_numbers": "04 18 24 51 56 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2026-01-03T00:00:00.000",
+    "winning_numbers": "18 21 40 53 60 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-12-31T00:00:00.000",
+    "winning_numbers": "11 18 21 24 38 26",
+    "multiplier": "10"
+  },
+  {
+    "draw_date": "2025-12-29T00:00:00.000",
+    "winning_numbers": "11 19 34 48 53 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-12-27T00:00:00.000",
+    "winning_numbers": "05 20 34 39 62 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-12-24T00:00:00.000",
+    "winning_numbers": "04 25 31 52 59 19",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-12-22T00:00:00.000",
+    "winning_numbers": "03 18 36 41 54 07",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-12-20T00:00:00.000",
+    "winning_numbers": "04 05 28 52 69 20",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-12-17T00:00:00.000",
+    "winning_numbers": "25 33 53 62 66 17",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-12-15T00:00:00.000",
+    "winning_numbers": "23 35 59 63 68 02",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-12-13T00:00:00.000",
+    "winning_numbers": "01 28 31 57 58 16",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-12-10T00:00:00.000",
+    "winning_numbers": "10 16 29 33 69 22",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-12-08T00:00:00.000",
+    "winning_numbers": "08 32 52 56 64 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-12-06T00:00:00.000",
+    "winning_numbers": "13 14 26 28 44 07",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-12-03T00:00:00.000",
+    "winning_numbers": "01 14 20 46 51 26",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-12-01T00:00:00.000",
+    "winning_numbers": "05 18 26 47 59 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-11-29T00:00:00.000",
+    "winning_numbers": "19 22 30 32 59 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-11-26T00:00:00.000",
+    "winning_numbers": "07 08 15 19 28 03",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-11-24T00:00:00.000",
+    "winning_numbers": "08 16 26 30 58 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-11-22T00:00:00.000",
+    "winning_numbers": "28 32 36 51 69 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-11-19T00:00:00.000",
+    "winning_numbers": "10 31 49 51 68 19",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-11-17T00:00:00.000",
+    "winning_numbers": "07 33 50 57 66 23",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2025-11-15T00:00:00.000",
+    "winning_numbers": "06 07 12 47 53 21",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-11-12T00:00:00.000",
+    "winning_numbers": "29 39 43 51 65 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-11-10T00:00:00.000",
+    "winning_numbers": "06 28 44 48 58 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-11-08T00:00:00.000",
+    "winning_numbers": "03 53 60 62 68 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-11-05T00:00:00.000",
+    "winning_numbers": "09 17 29 61 66 26",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2025-11-03T00:00:00.000",
+    "winning_numbers": "03 32 40 43 57 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-11-01T00:00:00.000",
+    "winning_numbers": "02 26 43 44 62 22",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-29T00:00:00.000",
+    "winning_numbers": "04 24 49 60 65 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-27T00:00:00.000",
+    "winning_numbers": "17 39 43 51 66 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-25T00:00:00.000",
+    "winning_numbers": "02 12 22 39 67 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-22T00:00:00.000",
+    "winning_numbers": "18 37 52 54 60 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-20T00:00:00.000",
+    "winning_numbers": "32 38 66 67 69 19",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-18T00:00:00.000",
+    "winning_numbers": "03 11 27 40 58 10",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-10-15T00:00:00.000",
+    "winning_numbers": "10 13 28 34 47 15",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-10-13T00:00:00.000",
+    "winning_numbers": "13 14 32 52 64 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-11T00:00:00.000",
+    "winning_numbers": "13 16 18 20 27 10",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-08T00:00:00.000",
+    "winning_numbers": "08 10 44 48 54 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-06T00:00:00.000",
+    "winning_numbers": "28 29 32 66 67 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-04T00:00:00.000",
+    "winning_numbers": "03 07 47 67 68 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-10-01T00:00:00.000",
+    "winning_numbers": "08 17 22 28 55 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-09-29T00:00:00.000",
+    "winning_numbers": "01 03 27 60 65 16",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2025-09-27T00:00:00.000",
+    "winning_numbers": "10 16 32 61 66 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-09-24T00:00:00.000",
+    "winning_numbers": "15 31 45 49 53 19",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-09-22T00:00:00.000",
+    "winning_numbers": "03 29 42 46 59 15",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-09-20T00:00:00.000",
+    "winning_numbers": "15 29 64 66 67 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-09-17T00:00:00.000",
+    "winning_numbers": "07 30 50 54 62 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-09-15T00:00:00.000",
+    "winning_numbers": "14 15 32 42 49 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-09-13T00:00:00.000",
+    "winning_numbers": "28 37 42 50 53 19",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-09-10T00:00:00.000",
+    "winning_numbers": "02 24 45 53 64 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-09-08T00:00:00.000",
+    "winning_numbers": "26 28 41 53 64 09",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-09-06T00:00:00.000",
+    "winning_numbers": "11 23 44 61 62 17",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-09-03T00:00:00.000",
+    "winning_numbers": "03 16 29 61 69 22",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-09-01T00:00:00.000",
+    "winning_numbers": "08 23 25 40 53 05",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-08-30T00:00:00.000",
+    "winning_numbers": "03 18 22 27 33 17",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-08-27T00:00:00.000",
+    "winning_numbers": "09 12 22 41 61 25",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-08-25T00:00:00.000",
+    "winning_numbers": "16 19 34 37 64 22",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-08-23T00:00:00.000",
+    "winning_numbers": "11 14 34 47 51 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-08-20T00:00:00.000",
+    "winning_numbers": "31 59 62 65 68 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-08-18T00:00:00.000",
+    "winning_numbers": "15 46 61 63 64 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-08-16T00:00:00.000",
+    "winning_numbers": "23 40 49 65 69 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-08-13T00:00:00.000",
+    "winning_numbers": "04 11 40 44 50 04",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-08-11T00:00:00.000",
+    "winning_numbers": "06 16 33 40 62 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-08-09T00:00:00.000",
+    "winning_numbers": "07 14 23 24 60 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-08-06T00:00:00.000",
+    "winning_numbers": "15 27 43 45 53 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-08-04T00:00:00.000",
+    "winning_numbers": "08 09 19 31 38 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-08-02T00:00:00.000",
+    "winning_numbers": "06 18 34 35 36 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-07-30T00:00:00.000",
+    "winning_numbers": "04 15 35 50 64 08",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-07-28T00:00:00.000",
+    "winning_numbers": "07 35 36 43 62 03",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-07-26T00:00:00.000",
+    "winning_numbers": "08 31 57 65 67 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-07-23T00:00:00.000",
+    "winning_numbers": "02 18 19 25 35 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-07-21T00:00:00.000",
+    "winning_numbers": "08 11 28 33 42 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-07-19T00:00:00.000",
+    "winning_numbers": "28 48 51 61 69 20",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-07-16T00:00:00.000",
+    "winning_numbers": "04 21 43 48 49 22",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-07-14T00:00:00.000",
+    "winning_numbers": "08 12 45 46 63 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-07-12T00:00:00.000",
+    "winning_numbers": "08 16 24 33 54 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-07-09T00:00:00.000",
+    "winning_numbers": "05 09 25 28 69 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-07-07T00:00:00.000",
+    "winning_numbers": "33 35 58 61 69 25",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2025-07-05T00:00:00.000",
+    "winning_numbers": "01 28 34 50 58 08",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-07-02T00:00:00.000",
+    "winning_numbers": "07 19 21 54 63 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-06-30T00:00:00.000",
+    "winning_numbers": "13 28 44 52 55 06",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-06-28T00:00:00.000",
+    "winning_numbers": "04 35 43 52 62 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-06-25T00:00:00.000",
+    "winning_numbers": "02 12 37 51 61 22",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-06-23T00:00:00.000",
+    "winning_numbers": "05 25 42 44 65 20",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-06-21T00:00:00.000",
+    "winning_numbers": "03 16 32 52 62 24",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-06-18T00:00:00.000",
+    "winning_numbers": "23 29 50 64 67 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-06-16T00:00:00.000",
+    "winning_numbers": "17 21 23 27 52 19",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2025-06-14T00:00:00.000",
+    "winning_numbers": "04 06 09 23 59 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-06-11T00:00:00.000",
+    "winning_numbers": "13 25 29 37 53 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-06-09T00:00:00.000",
+    "winning_numbers": "30 33 40 43 52 25",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-06-07T00:00:00.000",
+    "winning_numbers": "31 36 43 48 62 25",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-06-04T00:00:00.000",
+    "winning_numbers": "05 17 23 35 45 24",
+    "multiplier": "10"
+  },
+  {
+    "draw_date": "2025-06-02T00:00:00.000",
+    "winning_numbers": "01 07 44 57 61 21",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-05-31T00:00:00.000",
+    "winning_numbers": "01 29 37 56 68 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-05-28T00:00:00.000",
+    "winning_numbers": "23 27 32 35 59 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-05-26T00:00:00.000",
+    "winning_numbers": "13 47 52 64 67 25",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-05-24T00:00:00.000",
+    "winning_numbers": "12 18 28 48 52 05",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-05-21T00:00:00.000",
+    "winning_numbers": "09 29 31 34 43 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-05-19T00:00:00.000",
+    "winning_numbers": "13 14 37 50 60 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-05-17T00:00:00.000",
+    "winning_numbers": "07 34 40 42 52 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-05-14T00:00:00.000",
+    "winning_numbers": "04 10 24 29 53 04",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-05-12T00:00:00.000",
+    "winning_numbers": "15 16 41 48 60 21",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-05-10T00:00:00.000",
+    "winning_numbers": "05 20 28 39 42 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-05-07T00:00:00.000",
+    "winning_numbers": "14 15 30 40 59 20",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-05-05T00:00:00.000",
+    "winning_numbers": "16 34 40 45 66 19",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-05-03T00:00:00.000",
+    "winning_numbers": "10 21 23 35 65 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-04-30T00:00:00.000",
+    "winning_numbers": "01 02 03 57 59 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-04-28T00:00:00.000",
+    "winning_numbers": "26 43 51 56 60 24",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-04-26T00:00:00.000",
+    "winning_numbers": "01 12 14 18 69 02",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-04-23T00:00:00.000",
+    "winning_numbers": "15 44 63 66 69 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-04-21T00:00:00.000",
+    "winning_numbers": "04 33 45 46 51 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-04-19T00:00:00.000",
+    "winning_numbers": "07 25 37 39 63 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-04-16T00:00:00.000",
+    "winning_numbers": "20 24 42 43 49 19",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-04-14T00:00:00.000",
+    "winning_numbers": "03 20 30 52 62 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-04-12T00:00:00.000",
+    "winning_numbers": "16 22 44 45 53 19",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-04-09T00:00:00.000",
+    "winning_numbers": "04 29 37 55 67 10",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-04-07T00:00:00.000",
+    "winning_numbers": "20 23 48 59 66 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-04-05T00:00:00.000",
+    "winning_numbers": "04 23 30 46 62 02",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-04-02T00:00:00.000",
+    "winning_numbers": "05 17 41 64 69 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-03-31T00:00:00.000",
+    "winning_numbers": "12 41 44 52 64 25",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-03-29T00:00:00.000",
+    "winning_numbers": "07 11 21 53 61 02",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-03-26T00:00:00.000",
+    "winning_numbers": "05 20 29 39 53 06",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-03-24T00:00:00.000",
+    "winning_numbers": "06 23 35 36 47 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-03-22T00:00:00.000",
+    "winning_numbers": "06 07 25 46 57 12",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-03-19T00:00:00.000",
+    "winning_numbers": "08 11 21 49 59 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-03-17T00:00:00.000",
+    "winning_numbers": "11 18 23 38 60 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-03-15T00:00:00.000",
+    "winning_numbers": "12 28 33 36 54 05",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-03-12T00:00:00.000",
+    "winning_numbers": "11 13 28 51 58 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-03-10T00:00:00.000",
+    "winning_numbers": "17 40 47 50 55 06",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-03-08T00:00:00.000",
+    "winning_numbers": "02 04 16 23 63 13",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-03-05T00:00:00.000",
+    "winning_numbers": "24 28 40 63 65 20",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-03-03T00:00:00.000",
+    "winning_numbers": "18 20 50 52 56 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-03-01T00:00:00.000",
+    "winning_numbers": "02 23 36 44 49 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-02-26T00:00:00.000",
+    "winning_numbers": "28 48 55 60 62 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-02-24T00:00:00.000",
+    "winning_numbers": "10 11 34 59 68 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-02-22T00:00:00.000",
+    "winning_numbers": "07 18 22 50 65 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-02-19T00:00:00.000",
+    "winning_numbers": "06 21 28 49 60 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-02-17T00:00:00.000",
+    "winning_numbers": "04 44 47 52 57 09",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2025-02-15T00:00:00.000",
+    "winning_numbers": "03 16 45 54 56 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-02-12T00:00:00.000",
+    "winning_numbers": "21 32 36 45 49 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-02-10T00:00:00.000",
+    "winning_numbers": "02 17 18 29 43 03",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-02-08T00:00:00.000",
+    "winning_numbers": "23 44 57 60 62 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-02-05T00:00:00.000",
+    "winning_numbers": "19 27 30 50 62 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-02-03T00:00:00.000",
+    "winning_numbers": "12 37 47 54 60 17",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-02-01T00:00:00.000",
+    "winning_numbers": "23 29 32 49 61 08",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-01-29T00:00:00.000",
+    "winning_numbers": "08 12 31 33 38 18",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-01-27T00:00:00.000",
+    "winning_numbers": "02 40 47 53 55 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-01-25T00:00:00.000",
+    "winning_numbers": "08 15 17 53 66 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-01-22T00:00:00.000",
+    "winning_numbers": "05 06 27 40 49 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-01-20T00:00:00.000",
+    "winning_numbers": "15 16 32 47 54 06",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-01-18T00:00:00.000",
+    "winning_numbers": "14 31 35 64 69 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-01-15T00:00:00.000",
+    "winning_numbers": "08 41 52 53 58 07",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-01-13T00:00:00.000",
+    "winning_numbers": "04 06 16 39 66 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-01-11T00:00:00.000",
+    "winning_numbers": "03 06 32 37 65 04",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2025-01-08T00:00:00.000",
+    "winning_numbers": "01 20 36 38 43 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-01-06T00:00:00.000",
+    "winning_numbers": "17 34 46 66 67 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-01-04T00:00:00.000",
+    "winning_numbers": "26 32 43 54 56 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2025-01-01T00:00:00.000",
+    "winning_numbers": "06 12 28 35 66 26",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-12-30T00:00:00.000",
+    "winning_numbers": "09 19 33 38 39 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-12-28T00:00:00.000",
+    "winning_numbers": "06 31 51 54 55 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-12-25T00:00:00.000",
+    "winning_numbers": "15 26 27 30 35 03",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-12-23T00:00:00.000",
+    "winning_numbers": "22 42 44 57 64 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-12-21T00:00:00.000",
+    "winning_numbers": "01 12 17 21 58 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-12-18T00:00:00.000",
+    "winning_numbers": "06 15 18 33 49 07",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-12-16T00:00:00.000",
+    "winning_numbers": "09 30 33 57 61 17",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-12-14T00:00:00.000",
+    "winning_numbers": "12 17 23 52 67 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-12-11T00:00:00.000",
+    "winning_numbers": "13 44 50 52 54 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-12-09T00:00:00.000",
+    "winning_numbers": "35 37 40 45 51 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-12-07T00:00:00.000",
+    "winning_numbers": "01 31 43 55 57 22",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-12-04T00:00:00.000",
+    "winning_numbers": "01 23 25 28 61 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-12-02T00:00:00.000",
+    "winning_numbers": "03 09 26 61 67 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-11-30T00:00:00.000",
+    "winning_numbers": "04 24 29 39 63 25",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2024-11-27T00:00:00.000",
+    "winning_numbers": "01 06 07 13 40 05",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-11-25T00:00:00.000",
+    "winning_numbers": "05 35 45 60 63 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-11-23T00:00:00.000",
+    "winning_numbers": "12 13 34 44 67 08",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-11-20T00:00:00.000",
+    "winning_numbers": "16 30 60 62 64 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-11-18T00:00:00.000",
+    "winning_numbers": "27 31 41 52 69 26",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-11-16T00:00:00.000",
+    "winning_numbers": "21 22 25 32 38 16",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-11-13T00:00:00.000",
+    "winning_numbers": "09 20 26 43 58 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-11-11T00:00:00.000",
+    "winning_numbers": "03 21 24 34 46 09",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-11-09T00:00:00.000",
+    "winning_numbers": "11 24 50 56 66 16",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-11-06T00:00:00.000",
+    "winning_numbers": "12 17 37 58 62 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-11-04T00:00:00.000",
+    "winning_numbers": "06 18 33 48 53 21",
+    "multiplier": "10"
+  },
+  {
+    "draw_date": "2024-11-02T00:00:00.000",
+    "winning_numbers": "10 45 48 58 61 02",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-10-30T00:00:00.000",
+    "winning_numbers": "13 22 29 43 58 22",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-10-28T00:00:00.000",
+    "winning_numbers": "21 27 32 48 67 17",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-10-26T00:00:00.000",
+    "winning_numbers": "08 12 40 45 51 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-10-23T00:00:00.000",
+    "winning_numbers": "02 15 27 29 39 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-10-21T00:00:00.000",
+    "winning_numbers": "01 25 57 62 64 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-10-19T00:00:00.000",
+    "winning_numbers": "07 16 19 45 64 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-10-16T00:00:00.000",
+    "winning_numbers": "04 30 39 44 60 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-10-14T00:00:00.000",
+    "winning_numbers": "14 18 33 64 67 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-10-12T00:00:00.000",
+    "winning_numbers": "05 14 20 41 57 06",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-10-09T00:00:00.000",
+    "winning_numbers": "25 32 43 53 66 10",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-10-07T00:00:00.000",
+    "winning_numbers": "18 30 31 52 63 22",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-10-05T00:00:00.000",
+    "winning_numbers": "02 12 46 52 65 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-10-02T00:00:00.000",
+    "winning_numbers": "01 02 21 37 43 21",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-09-30T00:00:00.000",
+    "winning_numbers": "09 11 30 43 69 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-09-28T00:00:00.000",
+    "winning_numbers": "03 11 13 24 39 22",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-09-25T00:00:00.000",
+    "winning_numbers": "02 26 45 46 52 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-09-23T00:00:00.000",
+    "winning_numbers": "15 21 25 37 45 19",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-09-21T00:00:00.000",
+    "winning_numbers": "17 19 21 37 45 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-09-18T00:00:00.000",
+    "winning_numbers": "01 11 22 47 68 07",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2024-09-16T00:00:00.000",
+    "winning_numbers": "08 09 11 27 31 17",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-09-14T00:00:00.000",
+    "winning_numbers": "29 34 38 48 56 16",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-09-11T00:00:00.000",
+    "winning_numbers": "10 12 55 65 67 03",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-09-09T00:00:00.000",
+    "winning_numbers": "01 16 21 47 60 05",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-09-07T00:00:00.000",
+    "winning_numbers": "14 34 37 55 63 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-09-04T00:00:00.000",
+    "winning_numbers": "07 10 21 33 59 20",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-09-02T00:00:00.000",
+    "winning_numbers": "08 42 46 48 53 22",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-08-31T00:00:00.000",
+    "winning_numbers": "04 34 35 38 69 19",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-08-28T00:00:00.000",
+    "winning_numbers": "05 33 47 50 64 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-08-26T00:00:00.000",
+    "winning_numbers": "02 04 23 68 69 15",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-08-24T00:00:00.000",
+    "winning_numbers": "05 15 21 24 43 17",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-08-21T00:00:00.000",
+    "winning_numbers": "27 31 33 38 67 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-08-19T00:00:00.000",
+    "winning_numbers": "01 02 15 23 28 10",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-08-17T00:00:00.000",
+    "winning_numbers": "12 31 43 45 46 22",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-08-14T00:00:00.000",
+    "winning_numbers": "08 09 23 29 62 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-08-12T00:00:00.000",
+    "winning_numbers": "09 22 57 67 68 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-08-10T00:00:00.000",
+    "winning_numbers": "09 24 33 64 69 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-08-07T00:00:00.000",
+    "winning_numbers": "06 19 35 47 57 09",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-08-05T00:00:00.000",
+    "winning_numbers": "29 42 44 51 54 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-08-03T00:00:00.000",
+    "winning_numbers": "13 33 40 60 61 20",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-07-31T00:00:00.000",
+    "winning_numbers": "23 34 37 50 58 07",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-07-29T00:00:00.000",
+    "winning_numbers": "11 27 30 33 44 16",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-07-27T00:00:00.000",
+    "winning_numbers": "03 31 37 40 64 17",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-07-24T00:00:00.000",
+    "winning_numbers": "16 42 59 63 68 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-07-22T00:00:00.000",
+    "winning_numbers": "31 36 56 58 69 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-07-20T00:00:00.000",
+    "winning_numbers": "18 25 31 40 57 04",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-07-17T00:00:00.000",
+    "winning_numbers": "24 27 32 47 66 26",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-07-15T00:00:00.000",
+    "winning_numbers": "09 31 39 40 45 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-07-13T00:00:00.000",
+    "winning_numbers": "09 55 59 66 69 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-07-10T00:00:00.000",
+    "winning_numbers": "07 11 12 27 46 26",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-07-08T00:00:00.000",
+    "winning_numbers": "20 22 31 33 45 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-07-06T00:00:00.000",
+    "winning_numbers": "05 32 35 39 49 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-07-03T00:00:00.000",
+    "winning_numbers": "02 26 33 55 57 22",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-07-01T00:00:00.000",
+    "winning_numbers": "05 09 32 39 55 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-06-29T00:00:00.000",
+    "winning_numbers": "26 51 54 61 69 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-06-26T00:00:00.000",
+    "winning_numbers": "04 09 36 47 56 07",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-06-24T00:00:00.000",
+    "winning_numbers": "05 06 36 53 69 08",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-06-22T00:00:00.000",
+    "winning_numbers": "04 05 15 32 62 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-06-19T00:00:00.000",
+    "winning_numbers": "04 27 44 50 64 07",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-06-17T00:00:00.000",
+    "winning_numbers": "30 48 53 58 66 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-06-15T00:00:00.000",
+    "winning_numbers": "04 36 48 54 56 02",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-06-12T00:00:00.000",
+    "winning_numbers": "19 30 31 61 62 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-06-10T00:00:00.000",
+    "winning_numbers": "03 10 33 58 59 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-06-08T00:00:00.000",
+    "winning_numbers": "08 38 52 54 64 15",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-06-05T00:00:00.000",
+    "winning_numbers": "08 44 45 51 69 12",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-06-03T00:00:00.000",
+    "winning_numbers": "19 29 35 36 45 16",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-06-01T00:00:00.000",
+    "winning_numbers": "28 38 52 54 68 08",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-29T00:00:00.000",
+    "winning_numbers": "17 34 56 60 61 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-27T00:00:00.000",
+    "winning_numbers": "09 30 39 49 59 21",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-05-25T00:00:00.000",
+    "winning_numbers": "06 33 35 36 64 24",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-05-22T00:00:00.000",
+    "winning_numbers": "05 16 18 26 67 04",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-05-20T00:00:00.000",
+    "winning_numbers": "01 07 48 64 68 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-18T00:00:00.000",
+    "winning_numbers": "19 36 37 42 59 19",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-15T00:00:00.000",
+    "winning_numbers": "19 42 45 55 69 06",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-13T00:00:00.000",
+    "winning_numbers": "05 14 29 38 66 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-11T00:00:00.000",
+    "winning_numbers": "03 06 39 49 67 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-08T00:00:00.000",
+    "winning_numbers": "07 41 43 44 51 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-06T00:00:00.000",
+    "winning_numbers": "07 23 24 56 60 25",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-04T00:00:00.000",
+    "winning_numbers": "14 20 23 53 69 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-05-01T00:00:00.000",
+    "winning_numbers": "01 11 19 21 68 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-04-29T00:00:00.000",
+    "winning_numbers": "11 38 47 67 69 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-04-27T00:00:00.000",
+    "winning_numbers": "09 30 53 55 62 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-04-24T00:00:00.000",
+    "winning_numbers": "02 20 22 26 47 21",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2024-04-22T00:00:00.000",
+    "winning_numbers": "12 16 33 39 52 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-04-20T00:00:00.000",
+    "winning_numbers": "04 35 41 44 58 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-04-17T00:00:00.000",
+    "winning_numbers": "24 29 44 47 54 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-04-15T00:00:00.000",
+    "winning_numbers": "07 16 41 56 61 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-04-13T00:00:00.000",
+    "winning_numbers": "07 33 40 43 69 10",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-04-10T00:00:00.000",
+    "winning_numbers": "06 07 12 24 36 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-04-08T00:00:00.000",
+    "winning_numbers": "06 21 23 39 54 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-04-06T00:00:00.000",
+    "winning_numbers": "22 27 44 52 69 09",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-04-03T00:00:00.000",
+    "winning_numbers": "11 38 41 62 65 15",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-04-01T00:00:00.000",
+    "winning_numbers": "19 24 40 42 56 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-03-30T00:00:00.000",
+    "winning_numbers": "12 13 33 50 52 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-03-27T00:00:00.000",
+    "winning_numbers": "37 46 57 60 66 08",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-03-25T00:00:00.000",
+    "winning_numbers": "07 11 19 53 68 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-03-23T00:00:00.000",
+    "winning_numbers": "06 23 25 34 51 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-03-20T00:00:00.000",
+    "winning_numbers": "13 22 27 54 66 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-03-18T00:00:00.000",
+    "winning_numbers": "10 17 20 39 44 16",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-03-16T00:00:00.000",
+    "winning_numbers": "12 23 44 57 61 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-03-13T00:00:00.000",
+    "winning_numbers": "21 29 54 59 62 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-03-11T00:00:00.000",
+    "winning_numbers": "01 03 07 16 66 05",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-03-09T00:00:00.000",
+    "winning_numbers": "30 36 49 52 63 16",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-03-06T00:00:00.000",
+    "winning_numbers": "06 19 28 44 60 10",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-03-04T00:00:00.000",
+    "winning_numbers": "36 42 50 52 67 26",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-03-02T00:00:00.000",
+    "winning_numbers": "03 18 27 36 53 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-02-28T00:00:00.000",
+    "winning_numbers": "16 26 29 38 50 06",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-02-26T00:00:00.000",
+    "winning_numbers": "24 29 42 51 54 16",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-02-24T00:00:00.000",
+    "winning_numbers": "03 08 40 53 58 03",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-02-21T00:00:00.000",
+    "winning_numbers": "04 27 33 41 42 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-02-19T00:00:00.000",
+    "winning_numbers": "04 23 45 50 53 17",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-02-17T00:00:00.000",
+    "winning_numbers": "06 28 59 62 69 21",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-02-14T00:00:00.000",
+    "winning_numbers": "01 04 45 47 67 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-02-12T00:00:00.000",
+    "winning_numbers": "17 36 43 53 67 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-02-10T00:00:00.000",
+    "winning_numbers": "27 28 34 37 44 08",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-02-07T00:00:00.000",
+    "winning_numbers": "12 21 62 67 69 17",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-02-05T00:00:00.000",
+    "winning_numbers": "01 02 27 30 67 09",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2024-02-03T00:00:00.000",
+    "winning_numbers": "09 11 27 59 66 19",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-01-31T00:00:00.000",
+    "winning_numbers": "15 18 19 41 43 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-01-29T00:00:00.000",
+    "winning_numbers": "39 41 43 49 64 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-01-27T00:00:00.000",
+    "winning_numbers": "07 38 65 66 68 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-01-24T00:00:00.000",
+    "winning_numbers": "01 05 32 50 64 08",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2024-01-22T00:00:00.000",
+    "winning_numbers": "24 25 43 52 63 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-01-20T00:00:00.000",
+    "winning_numbers": "16 31 34 47 65 10",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-01-17T00:00:00.000",
+    "winning_numbers": "18 22 43 61 65 02",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2024-01-15T00:00:00.000",
+    "winning_numbers": "13 30 35 49 59 04",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-01-13T00:00:00.000",
+    "winning_numbers": "13 31 33 51 58 15",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-01-10T00:00:00.000",
+    "winning_numbers": "25 40 43 48 50 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-01-08T00:00:00.000",
+    "winning_numbers": "07 17 28 40 45 02",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2024-01-06T00:00:00.000",
+    "winning_numbers": "04 31 34 38 61 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2024-01-03T00:00:00.000",
+    "winning_numbers": "30 31 38 48 68 08",
+    "multiplier": "10"
+  },
+  {
+    "draw_date": "2024-01-01T00:00:00.000",
+    "winning_numbers": "12 21 42 44 49 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-12-30T00:00:00.000",
+    "winning_numbers": "10 11 26 27 34 07",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2023-12-27T00:00:00.000",
+    "winning_numbers": "04 11 38 51 68 05",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-12-25T00:00:00.000",
+    "winning_numbers": "05 12 20 24 29 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-12-23T00:00:00.000",
+    "winning_numbers": "09 14 17 18 53 06",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-12-20T00:00:00.000",
+    "winning_numbers": "27 35 41 56 60 16",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-12-18T00:00:00.000",
+    "winning_numbers": "05 08 19 34 39 26",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-12-16T00:00:00.000",
+    "winning_numbers": "03 09 10 20 62 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-12-13T00:00:00.000",
+    "winning_numbers": "03 08 41 56 64 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-12-11T00:00:00.000",
+    "winning_numbers": "01 24 27 31 62 20",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-12-09T00:00:00.000",
+    "winning_numbers": "05 25 26 40 60 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-12-06T00:00:00.000",
+    "winning_numbers": "02 12 37 56 65 21",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-12-04T00:00:00.000",
+    "winning_numbers": "18 19 27 28 45 09",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-12-02T00:00:00.000",
+    "winning_numbers": "28 35 41 47 60 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-29T00:00:00.000",
+    "winning_numbers": "06 47 50 61 68 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-27T00:00:00.000",
+    "winning_numbers": "02 21 38 61 66 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-25T00:00:00.000",
+    "winning_numbers": "27 33 63 66 68 09",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-22T00:00:00.000",
+    "winning_numbers": "20 24 33 39 42 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-20T00:00:00.000",
+    "winning_numbers": "19 26 30 39 63 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-18T00:00:00.000",
+    "winning_numbers": "34 50 51 61 67 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-15T00:00:00.000",
+    "winning_numbers": "03 04 51 53 60 06",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-11-13T00:00:00.000",
+    "winning_numbers": "24 33 35 37 42 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-11T00:00:00.000",
+    "winning_numbers": "01 12 14 24 57 07",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2023-11-08T00:00:00.000",
+    "winning_numbers": "14 21 33 39 62 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-06T00:00:00.000",
+    "winning_numbers": "12 25 40 59 61 26",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-04T00:00:00.000",
+    "winning_numbers": "01 28 30 34 52 06",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-11-01T00:00:00.000",
+    "winning_numbers": "22 26 39 47 63 12",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-10-30T00:00:00.000",
+    "winning_numbers": "19 22 34 66 69 05",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-10-28T00:00:00.000",
+    "winning_numbers": "14 24 50 59 64 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-10-25T00:00:00.000",
+    "winning_numbers": "25 27 41 53 68 02",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-10-23T00:00:00.000",
+    "winning_numbers": "18 21 25 46 64 21",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2023-10-21T00:00:00.000",
+    "winning_numbers": "06 15 24 67 68 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-10-18T00:00:00.000",
+    "winning_numbers": "01 04 13 35 58 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-10-16T00:00:00.000",
+    "winning_numbers": "02 27 31 44 64 18",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-10-14T00:00:00.000",
+    "winning_numbers": "14 16 42 48 64 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-10-11T00:00:00.000",
+    "winning_numbers": "22 24 40 52 64 10",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-10-09T00:00:00.000",
+    "winning_numbers": "16 34 46 55 67 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-10-07T00:00:00.000",
+    "winning_numbers": "47 54 57 60 65 19",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-10-04T00:00:00.000",
+    "winning_numbers": "09 35 54 63 64 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-10-02T00:00:00.000",
+    "winning_numbers": "12 26 27 43 47 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-09-30T00:00:00.000",
+    "winning_numbers": "19 30 37 44 46 22",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-09-27T00:00:00.000",
+    "winning_numbers": "01 07 46 47 63 07",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-09-25T00:00:00.000",
+    "winning_numbers": "10 12 22 36 50 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-09-23T00:00:00.000",
+    "winning_numbers": "01 12 20 33 66 21",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-09-20T00:00:00.000",
+    "winning_numbers": "16 27 59 62 63 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-09-18T00:00:00.000",
+    "winning_numbers": "02 21 26 40 42 09",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-09-16T00:00:00.000",
+    "winning_numbers": "08 11 19 24 46 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-09-13T00:00:00.000",
+    "winning_numbers": "22 30 37 44 45 18",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-09-11T00:00:00.000",
+    "winning_numbers": "09 25 27 53 66 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-09-09T00:00:00.000",
+    "winning_numbers": "11 19 29 63 68 25",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-09-06T00:00:00.000",
+    "winning_numbers": "09 14 20 23 63 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-09-04T00:00:00.000",
+    "winning_numbers": "01 26 32 46 51 13",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-09-02T00:00:00.000",
+    "winning_numbers": "25 38 42 66 67 19",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2023-08-30T00:00:00.000",
+    "winning_numbers": "04 13 35 61 69 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-28T00:00:00.000",
+    "winning_numbers": "04 06 25 55 68 26",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-26T00:00:00.000",
+    "winning_numbers": "20 22 26 28 63 05",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-08-23T00:00:00.000",
+    "winning_numbers": "25 30 32 33 55 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-21T00:00:00.000",
+    "winning_numbers": "03 04 12 22 28 16",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-19T00:00:00.000",
+    "winning_numbers": "01 25 27 38 62 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-16T00:00:00.000",
+    "winning_numbers": "09 11 17 19 55 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-14T00:00:00.000",
+    "winning_numbers": "32 34 37 39 47 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-12T00:00:00.000",
+    "winning_numbers": "19 21 37 50 65 26",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-09T00:00:00.000",
+    "winning_numbers": "10 15 21 67 69 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-07T00:00:00.000",
+    "winning_numbers": "06 13 20 35 54 22",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-05T00:00:00.000",
+    "winning_numbers": "18 42 44 62 65 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-08-02T00:00:00.000",
+    "winning_numbers": "23 24 33 51 64 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-31T00:00:00.000",
+    "winning_numbers": "02 11 48 58 65 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-29T00:00:00.000",
+    "winning_numbers": "10 25 27 34 38 02",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-07-26T00:00:00.000",
+    "winning_numbers": "03 16 40 48 60 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-24T00:00:00.000",
+    "winning_numbers": "03 04 12 28 49 25",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-22T00:00:00.000",
+    "winning_numbers": "25 27 36 37 63 07",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-19T00:00:00.000",
+    "winning_numbers": "07 10 11 13 24 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-17T00:00:00.000",
+    "winning_numbers": "05 08 09 17 41 21",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2023-07-15T00:00:00.000",
+    "winning_numbers": "02 09 43 55 57 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-12T00:00:00.000",
+    "winning_numbers": "23 35 45 66 67 20",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-07-10T00:00:00.000",
+    "winning_numbers": "02 24 34 53 58 13",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-08T00:00:00.000",
+    "winning_numbers": "07 23 24 32 43 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-05T00:00:00.000",
+    "winning_numbers": "17 24 48 62 68 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-07-03T00:00:00.000",
+    "winning_numbers": "15 26 31 38 61 03",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-07-01T00:00:00.000",
+    "winning_numbers": "04 17 35 49 61 08",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-06-28T00:00:00.000",
+    "winning_numbers": "19 25 34 57 68 04",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2023-06-26T00:00:00.000",
+    "winning_numbers": "06 28 39 43 54 12",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2023-06-24T00:00:00.000",
+    "winning_numbers": "02 38 44 50 62 19",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-06-21T00:00:00.000",
+    "winning_numbers": "05 11 33 35 63 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-06-19T00:00:00.000",
+    "winning_numbers": "36 39 52 57 69 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-06-17T00:00:00.000",
+    "winning_numbers": "02 12 45 61 64 26",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-06-14T00:00:00.000",
+    "winning_numbers": "03 20 36 42 64 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-06-12T00:00:00.000",
+    "winning_numbers": "02 03 16 23 68 07",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-06-10T00:00:00.000",
+    "winning_numbers": "21 32 42 46 50 04",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-06-07T00:00:00.000",
+    "winning_numbers": "16 21 29 53 66 02",
+    "multiplier": "5"
+  },
+  {
+    "draw_date": "2023-06-05T00:00:00.000",
+    "winning_numbers": "02 31 45 46 49 20",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-06-03T00:00:00.000",
+    "winning_numbers": "15 45 64 67 68 18",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-05-31T00:00:00.000",
+    "winning_numbers": "02 04 54 61 62 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-05-29T00:00:00.000",
+    "winning_numbers": "21 33 35 62 64 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-05-27T00:00:00.000",
+    "winning_numbers": "24 38 39 48 56 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-05-24T00:00:00.000",
+    "winning_numbers": "12 21 44 50 58 26",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-05-22T00:00:00.000",
+    "winning_numbers": "09 38 48 52 68 25",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2023-05-20T00:00:00.000",
+    "winning_numbers": "17 23 32 38 63 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-05-17T00:00:00.000",
+    "winning_numbers": "18 34 37 45 51 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-05-15T00:00:00.000",
+    "winning_numbers": "01 26 28 55 58 25",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-05-13T00:00:00.000",
+    "winning_numbers": "03 15 20 23 46 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-05-10T00:00:00.000",
+    "winning_numbers": "21 24 33 55 69 03",
+    "multiplier": "10"
+  },
+  {
+    "draw_date": "2023-05-08T00:00:00.000",
+    "winning_numbers": "15 20 33 36 43 12",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-05-06T00:00:00.000",
+    "winning_numbers": "31 39 47 51 53 06",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-05-03T00:00:00.000",
+    "winning_numbers": "21 26 30 45 47 23",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-05-01T00:00:00.000",
+    "winning_numbers": "03 38 55 61 66 01",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-04-29T00:00:00.000",
+    "winning_numbers": "16 53 54 57 65 08",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-04-26T00:00:00.000",
+    "winning_numbers": "02 15 30 35 49 06",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-04-24T00:00:00.000",
+    "winning_numbers": "19 21 55 66 68 03",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-04-22T00:00:00.000",
+    "winning_numbers": "17 36 47 63 68 25",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-04-19T00:00:00.000",
+    "winning_numbers": "04 11 21 38 64 11",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-04-17T00:00:00.000",
+    "winning_numbers": "23 25 35 63 64 25",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-04-15T00:00:00.000",
+    "winning_numbers": "01 33 34 56 59 18",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-04-12T00:00:00.000",
+    "winning_numbers": "09 36 41 44 59 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-04-10T00:00:00.000",
+    "winning_numbers": "09 10 36 46 52 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-04-08T00:00:00.000",
+    "winning_numbers": "11 22 24 51 60 18",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-04-05T00:00:00.000",
+    "winning_numbers": "03 05 09 42 52 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-04-03T00:00:00.000",
+    "winning_numbers": "16 30 31 54 68 01",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-04-01T00:00:00.000",
+    "winning_numbers": "11 19 21 29 52 17",
+    "multiplier": "4"
+  },
+  {
+    "draw_date": "2023-03-29T00:00:00.000",
+    "winning_numbers": "04 09 24 46 66 07",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-03-27T00:00:00.000",
+    "winning_numbers": "19 26 36 43 58 14",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-03-25T00:00:00.000",
+    "winning_numbers": "15 17 18 47 57 19",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-03-22T00:00:00.000",
+    "winning_numbers": "27 28 37 50 57 05",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-03-20T00:00:00.000",
+    "winning_numbers": "01 27 32 47 67 14",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-03-18T00:00:00.000",
+    "winning_numbers": "14 20 30 54 69 11",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-03-15T00:00:00.000",
+    "winning_numbers": "16 18 33 37 50 08",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-03-13T00:00:00.000",
+    "winning_numbers": "03 10 24 46 63 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-03-11T00:00:00.000",
+    "winning_numbers": "11 20 33 43 58 24",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-03-08T00:00:00.000",
+    "winning_numbers": "26 27 43 61 69 04",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-03-06T00:00:00.000",
+    "winning_numbers": "02 13 29 58 69 04",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-03-04T00:00:00.000",
+    "winning_numbers": "10 16 18 40 66 16",
+    "multiplier": "3"
+  },
+  {
+    "draw_date": "2023-03-01T00:00:00.000",
+    "winning_numbers": "02 09 28 36 53 04",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-02-27T00:00:00.000",
+    "winning_numbers": "16 28 49 51 55 23",
+    "multiplier": "2"
+  },
+  {
+    "draw_date": "2023-02-25T00:00:00.000",
+    "winning_numbers": "11 24 58 66 67 26",
+    "multiplier": "3"
   }
 ]
