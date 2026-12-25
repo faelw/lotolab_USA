@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:23:15.970Z",
+  "updated_at": "2026-12-25T22:59:04.490Z",
   "games": [
     {
       "id": "mega_millions",
@@ -194,14 +194,14 @@
       "id": "ca_daily3",
       "name": "Daily 3 (CA)",
       "state": "CA",
-      "date": "2026-12-24T00:00:00.000",
+      "date": "2026-12-25T00:00:00.000",
       "numbers": [
-        "4",
-        "5",
-        "4"
+        "2",
+        "6",
+        "9"
       ],
       "extra": null,
-      "session": "evening",
+      "session": "midday",
       "jackpot": "~$500"
     },
     {
