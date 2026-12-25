@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:06.918Z",
+  "updated_at": "2026-12-25T19:23:15.970Z",
   "games": [
     {
       "id": "mega_millions",
@@ -288,16 +288,16 @@
       "id": "ma_mass_cash",
       "name": "Mass Cash",
       "state": "MA",
-      "date": "2026-12-24T00:00:00.000",
+      "date": "2026-12-25T00:00:00.000",
       "numbers": [
-        "01",
         "05",
-        "11",
+        "07",
+        "10",
         "15",
-        "35"
+        "33"
       ],
       "extra": null,
-      "session": "evening",
+      "session": "midday",
       "jackpot": "$100,000"
     },
     {
