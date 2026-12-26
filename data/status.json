@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:54:30.389Z",
+  "updated_at": "2026-12-26T18:13:08.910Z",
   "games": {
     "mega_millions": {
       "ultimo": "2026-12-25",
@@ -222,22 +222,22 @@
       }
     },
     "nj_pick3": {
-      "ultimo": "2026-12-24",
+      "ultimo": "2026-12-26",
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 8002,
+        "total": 8003,
         "desde": "2016-01-01",
         "cheio": true,
         "aviso": null
       }
     },
     "nj_pick4": {
-      "ultimo": "2026-12-24",
+      "ultimo": "2026-12-26",
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 8002,
+        "total": 8003,
         "desde": "2016-01-01",
         "cheio": true,
         "aviso": null
