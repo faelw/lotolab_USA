@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:13:08.910Z",
+  "updated_at": "2026-12-26T21:54:00.507Z",
   "games": {
     "mega_millions": {
       "ultimo": "2026-12-25",
@@ -123,11 +123,11 @@
       }
     },
     "ca_daily3": {
-      "ultimo": "2026-12-25",
-      "sorteios": 366,
+      "ultimo": "2026-12-26",
+      "sorteios": 367,
       "erro": null,
       "completo": {
-        "total": 366,
+        "total": 367,
         "desde": "2026-06-26",
         "cheio": true,
         "aviso": null
@@ -189,11 +189,11 @@
       }
     },
     "ma_mass_cash": {
-      "ultimo": "2026-12-25",
+      "ultimo": "2026-12-26",
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 6137,
+        "total": 6138,
         "desde": "2011-07-17",
         "cheio": true,
         "aviso": null
