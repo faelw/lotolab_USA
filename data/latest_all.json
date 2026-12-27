@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:04:48.656Z",
+  "updated_at": "2026-12-27T18:31:40.127Z",
   "games": [
     {
       "id": "mega_millions",
@@ -337,29 +337,29 @@
       "id": "nj_pick3",
       "name": "Pick-3 (NJ)",
       "state": "NJ",
-      "date": "2026-12-26T00:00:00.000",
+      "date": "2026-12-27T00:00:00.000",
       "numbers": [
-        "9",
-        "7",
+        "3",
+        "0",
         "4"
       ],
       "extra": null,
-      "session": "evening",
+      "session": "midday",
       "jackpot": "$500"
     },
     {
       "id": "nj_pick4",
       "name": "Pick-4 (NJ)",
       "state": "NJ",
-      "date": "2026-12-26T00:00:00.000",
+      "date": "2026-12-27T00:00:00.000",
       "numbers": [
-        "5",
-        "9",
+        "0",
         "3",
+        "2",
         "0"
       ],
       "extra": null,
-      "session": "evening",
+      "session": "midday",
       "jackpot": "$5,000"
     }
   ]
