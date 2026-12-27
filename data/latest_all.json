@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:58:11.295Z",
+  "updated_at": "2026-12-27T11:24:52.691Z",
   "games": [
     {
       "id": "mega_millions",
@@ -117,11 +117,11 @@
       "id": "numbers",
       "name": "Numbers",
       "state": "NY",
-      "date": "2026-12-25T00:00:00.000",
+      "date": "2026-12-26T00:00:00.000",
       "numbers": [
+        "0",
         "9",
-        "9",
-        "9"
+        "3"
       ],
       "extra": null,
       "session": null,
@@ -131,12 +131,12 @@
       "id": "win_4",
       "name": "Win 4",
       "state": "NY",
-      "date": "2026-12-25T00:00:00.000",
+      "date": "2026-12-26T00:00:00.000",
       "numbers": [
-        "8",
+        "9",
         "1",
-        "4",
-        "1"
+        "8",
+        "5"
       ],
       "extra": null,
       "session": null,
