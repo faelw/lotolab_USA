@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:31:40.127Z",
+  "updated_at": "2026-12-27T22:20:42.972Z",
   "games": [
     {
       "id": "mega_millions",
@@ -194,14 +194,14 @@
       "id": "ca_daily3",
       "name": "Daily 3 (CA)",
       "state": "CA",
-      "date": "2026-12-26T00:00:00.000",
+      "date": "2026-12-27T00:00:00.000",
       "numbers": [
-        "8",
-        "8",
-        "5"
+        "4",
+        "0",
+        "8"
       ],
       "extra": null,
-      "session": "evening",
+      "session": "midday",
       "jackpot": "~$500"
     },
     {
@@ -288,16 +288,16 @@
       "id": "ma_mass_cash",
       "name": "Mass Cash",
       "state": "MA",
-      "date": "2026-12-26T00:00:00.000",
+      "date": "2026-12-27T00:00:00.000",
       "numbers": [
         "01",
-        "04",
-        "06",
-        "13",
-        "27"
+        "14",
+        "22",
+        "25",
+        "26"
       ],
       "extra": null,
-      "session": "evening",
+      "session": "midday",
       "jackpot": "$100,000"
     },
     {
