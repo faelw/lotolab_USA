@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:55:55.806Z",
+  "updated_at": "2026-12-28T13:38:35.513Z",
   "games": {
     "mega_millions": {
       "ultimo": "2026-12-25",
@@ -68,22 +68,22 @@
       }
     },
     "numbers": {
-      "ultimo": "2026-12-26",
+      "ultimo": "2026-12-27",
       "sorteios": 600,
       "erro": null,
       "completo": {
-        "total": 25985,
+        "total": 25987,
         "desde": "1980-09-02",
         "cheio": true,
         "aviso": null
       }
     },
     "win_4": {
-      "ultimo": "2026-12-26",
+      "ultimo": "2026-12-27",
       "sorteios": 600,
       "erro": null,
       "completo": {
-        "total": 25162,
+        "total": 25164,
         "desde": "1981-07-21",
         "cheio": true,
         "aviso": null
