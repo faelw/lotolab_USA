@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:58:33.642Z",
+  "updated_at": "2026-12-29T02:38:22.924Z",
   "games": {
     "mega_millions": {
       "ultimo": "2026-12-25",
@@ -178,11 +178,11 @@
       }
     },
     "ma_megabucks": {
-      "ultimo": "2026-12-26",
-      "sorteios": 468,
+      "ultimo": "2026-12-28",
+      "sorteios": 469,
       "erro": null,
       "completo": {
-        "total": 468,
+        "total": 469,
         "desde": "2024-01-01",
         "cheio": true,
         "aviso": null
@@ -193,7 +193,7 @@
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 6142,
+        "total": 6143,
         "desde": "2011-07-17",
         "cheio": true,
         "aviso": null
