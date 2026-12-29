@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:38:22.924Z",
+  "updated_at": "2026-12-29T03:47:38.790Z",
   "games": {
     "mega_millions": {
       "ultimo": "2026-12-25",
@@ -112,11 +112,11 @@
       }
     },
     "ca_fantasy5": {
-      "ultimo": "2026-12-27",
-      "sorteios": 186,
+      "ultimo": "2026-12-28",
+      "sorteios": 187,
       "erro": null,
       "completo": {
-        "total": 186,
+        "total": 187,
         "desde": "2026-06-25",
         "cheio": true,
         "aviso": null
@@ -124,21 +124,21 @@
     },
     "ca_daily3": {
       "ultimo": "2026-12-28",
-      "sorteios": 371,
+      "sorteios": 372,
       "erro": null,
       "completo": {
-        "total": 371,
+        "total": 372,
         "desde": "2026-06-26",
         "cheio": true,
         "aviso": null
       }
     },
     "ca_daily4": {
-      "ultimo": "2026-12-27",
-      "sorteios": 186,
+      "ultimo": "2026-12-28",
+      "sorteios": 187,
       "erro": null,
       "completo": {
-        "total": 186,
+        "total": 187,
         "desde": "2026-06-25",
         "cheio": true,
         "aviso": null

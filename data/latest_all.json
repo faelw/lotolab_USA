@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:38:22.924Z",
+  "updated_at": "2026-12-29T03:47:38.790Z",
   "games": [
     {
       "id": "mega_millions",
@@ -178,17 +178,17 @@
       "id": "ca_fantasy5",
       "name": "Fantasy 5 (CA)",
       "state": "CA",
-      "date": "2026-12-27T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "03",
-        "07",
-        "13",
-        "14",
-        "37"
+        "12",
+        "21",
+        "25",
+        "28",
+        "30"
       ],
       "extra": null,
       "session": null,
-      "jackpot": "$69,000"
+      "jackpot": "$162,000"
     },
     {
       "id": "ca_daily3",
@@ -198,22 +198,22 @@
       "numbers": [
         "4",
         "9",
-        "2"
+        "0"
       ],
       "extra": null,
-      "session": "midday",
+      "session": "evening",
       "jackpot": "~$500"
     },
     {
       "id": "ca_daily4",
       "name": "Daily 4 (CA)",
       "state": "CA",
-      "date": "2026-12-27T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "9",
+        "2",
         "5",
-        "1",
-        "8"
+        "0",
+        "6"
       ],
       "extra": null,
       "session": null,
