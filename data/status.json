@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:55:55.914Z",
+  "updated_at": "2026-12-29T20:52:34.764Z",
   "games": {
     "mega_millions": {
       "ultimo": "2026-12-25",
@@ -189,11 +189,11 @@
       }
     },
     "ma_mass_cash": {
-      "ultimo": "2026-12-28",
+      "ultimo": "2026-12-29",
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 6143,
+        "total": 6144,
         "desde": "2011-07-17",
         "cheio": true,
         "aviso": null
@@ -222,22 +222,22 @@
       }
     },
     "nj_pick3": {
-      "ultimo": "2026-12-28",
+      "ultimo": "2026-12-29",
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 8008,
+        "total": 8009,
         "desde": "2016-01-01",
         "cheio": true,
         "aviso": null
       }
     },
     "nj_pick4": {
-      "ultimo": "2026-12-28",
+      "ultimo": "2026-12-29",
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 8008,
+        "total": 8009,
         "desde": "2016-01-01",
         "cheio": true,
         "aviso": null
