@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:47:38.790Z",
+  "updated_at": "2026-12-29T09:43:28.961Z",
   "games": [
     {
       "id": "mega_millions",
@@ -21,31 +21,31 @@
       "id": "powerball",
       "name": "Powerball",
       "state": "US",
-      "date": "2026-12-26T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "27",
+        "12",
+        "39",
         "40",
-        "52",
-        "65",
-        "66"
+        "43",
+        "53"
       ],
-      "extra": "03",
+      "extra": "18",
       "session": null,
-      "jackpot": "$128 Million"
+      "jackpot": "$146 Million"
     },
     {
       "id": "millionaire_for_life",
       "name": "Millionaire for Life",
       "state": "US",
-      "date": "2026-12-27T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "06",
-        "09",
-        "18",
-        "24",
-        "57"
+        "12",
+        "26",
+        "27",
+        "44",
+        "46"
       ],
-      "extra": "04",
+      "extra": "01",
       "session": null,
       "jackpot": "$1M/Year for Life"
     },
@@ -53,13 +53,13 @@
       "id": "take5",
       "name": "Take 5",
       "state": "NY",
-      "date": "2026-12-27T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "05",
-        "09",
-        "23",
-        "31",
-        "39"
+        "11",
+        "13",
+        "16",
+        "29",
+        "32"
       ],
       "extra": null,
       "session": null,
@@ -86,28 +86,28 @@
       "id": "pick_10",
       "name": "Pick 10",
       "state": "NY",
-      "date": "2026-12-27T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "02",
-        "09",
-        "14",
-        "15",
-        "18",
-        "19",
-        "20",
-        "21",
-        "22",
+        "10",
+        "11",
+        "30",
+        "32",
         "33",
-        "34",
-        "35",
+        "37",
         "38",
         "39",
-        "40",
-        "42",
-        "49",
+        "44",
+        "50",
+        "52",
+        "54",
         "57",
-        "69",
-        "75"
+        "59",
+        "60",
+        "61",
+        "63",
+        "65",
+        "68",
+        "76"
       ],
       "extra": null,
       "session": null,
@@ -146,17 +146,17 @@
       "id": "lotto_america",
       "name": "Lotto America",
       "state": "US",
-      "date": "2026-12-26T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
         "14",
-        "15",
-        "22",
+        "24",
         "34",
-        "41"
+        "36",
+        "48"
       ],
-      "extra": "08",
+      "extra": "03",
       "session": null,
-      "jackpot": "$6.51 Million"
+      "jackpot": "$6.69 Million"
     },
     {
       "id": "ca_superlotto",
@@ -223,45 +223,45 @@
       "id": "tx_lotto",
       "name": "Lotto Texas",
       "state": "TX",
-      "date": "2026-12-26T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "14",
-        "17",
-        "19",
+        "03",
+        "06",
         "20",
-        "32",
-        "46"
+        "33",
+        "40",
+        "53"
       ],
       "extra": null,
       "session": null,
-      "jackpot": "$5.75 Million"
+      "jackpot": "$6 Million"
     },
     {
       "id": "tx_two_step",
       "name": "Texas Two Step",
       "state": "TX",
-      "date": "2026-12-24T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "07",
-        "09",
-        "30",
-        "32"
+        "02",
+        "28",
+        "29",
+        "30"
       ],
-      "extra": "32",
+      "extra": "18",
       "session": null,
-      "jackpot": "$225,000"
+      "jackpot": "$350,000"
     },
     {
       "id": "tx_cash5",
       "name": "Cash Five (TX)",
       "state": "TX",
-      "date": "2026-12-26T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "06",
-        "11",
-        "20",
-        "31",
-        "34"
+        "02",
+        "03",
+        "12",
+        "25",
+        "29"
       ],
       "extra": null,
       "session": null,
@@ -304,34 +304,34 @@
       "id": "nj_pick6",
       "name": "Pick-6 (NJ)",
       "state": "NJ",
-      "date": "2026-12-26T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "08",
-        "11",
-        "20",
-        "22",
-        "37",
+        "05",
+        "15",
+        "16",
+        "29",
+        "31",
         "39"
       ],
       "extra": null,
       "session": null,
-      "jackpot": "$5.4 Million"
+      "jackpot": "$5.9 Million"
     },
     {
       "id": "nj_cash5",
       "name": "Jersey Cash 5",
       "state": "NJ",
-      "date": "2026-12-27T00:00:00.000",
+      "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "12",
-        "22",
-        "33",
-        "34",
-        "42"
+        "05",
+        "07",
+        "11",
+        "17",
+        "26"
       ],
       "extra": null,
       "session": null,
-      "jackpot": "$258,000"
+      "jackpot": "$321,000"
     },
     {
       "id": "nj_pick3",
@@ -339,12 +339,12 @@
       "state": "NJ",
       "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "0",
+        "1",
         "7",
-        "2"
+        "5"
       ],
       "extra": null,
-      "session": "midday",
+      "session": "evening",
       "jackpot": "$500"
     },
     {
@@ -353,13 +353,13 @@
       "state": "NJ",
       "date": "2026-12-28T00:00:00.000",
       "numbers": [
-        "5",
-        "1",
-        "7",
-        "2"
+        "2",
+        "0",
+        "8",
+        "8"
       ],
       "extra": null,
-      "session": "midday",
+      "session": "evening",
       "jackpot": "$5,000"
     }
   ]
