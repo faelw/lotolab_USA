@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:19:45.130Z",
+  "updated_at": "2026-12-30T23:40:04.228Z",
   "games": {
     "mega_millions": {
       "ultimo": "2026-12-29",
@@ -103,7 +103,7 @@
     "ca_superlotto": {
       "ultimo": "2026-12-26",
       "sorteios": 107,
-      "erro": null,
+      "erro": "www.calottery.com: HTTP 403",
       "completo": {
         "total": 107,
         "desde": "2025-12-20",
@@ -114,7 +114,7 @@
     "ca_fantasy5": {
       "ultimo": "2026-12-29",
       "sorteios": 188,
-      "erro": null,
+      "erro": "www.calottery.com: HTTP 403",
       "completo": {
         "total": 188,
         "desde": "2026-06-25",
@@ -125,7 +125,7 @@
     "ca_daily3": {
       "ultimo": "2026-12-29",
       "sorteios": 374,
-      "erro": null,
+      "erro": "www.calottery.com: HTTP 403",
       "completo": {
         "total": 374,
         "desde": "2026-06-26",
@@ -136,7 +136,7 @@
     "ca_daily4": {
       "ultimo": "2026-12-29",
       "sorteios": 188,
-      "erro": null,
+      "erro": "www.calottery.com: HTTP 403",
       "completo": {
         "total": 188,
         "desde": "2026-06-25",
