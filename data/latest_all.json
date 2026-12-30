@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:10:49.629Z",
+  "updated_at": "2026-12-30T20:19:45.130Z",
   "games": [
     {
       "id": "mega_millions",
@@ -288,16 +288,16 @@
       "id": "ma_mass_cash",
       "name": "Mass Cash",
       "state": "MA",
-      "date": "2026-12-29T00:00:00.000",
+      "date": "2026-12-30T00:00:00.000",
       "numbers": [
-        "02",
-        "05",
-        "09",
-        "13",
-        "26"
+        "11",
+        "12",
+        "15",
+        "18",
+        "31"
       ],
       "extra": null,
-      "session": "evening",
+      "session": "midday",
       "jackpot": "$100,000"
     },
     {
@@ -337,29 +337,29 @@
       "id": "nj_pick3",
       "name": "Pick-3 (NJ)",
       "state": "NJ",
-      "date": "2026-12-29T00:00:00.000",
+      "date": "2026-12-30T00:00:00.000",
       "numbers": [
-        "4",
-        "4",
-        "1"
+        "0",
+        "2",
+        "7"
       ],
       "extra": null,
-      "session": "evening",
+      "session": "midday",
       "jackpot": "$500"
     },
     {
       "id": "nj_pick4",
       "name": "Pick-4 (NJ)",
       "state": "NJ",
-      "date": "2026-12-29T00:00:00.000",
+      "date": "2026-12-30T00:00:00.000",
       "numbers": [
-        "0",
-        "7",
-        "2",
-        "4"
+        "1",
+        "5",
+        "5",
+        "0"
       ],
       "extra": null,
-      "session": "evening",
+      "session": "midday",
       "jackpot": "$5,000"
     }
   ]
