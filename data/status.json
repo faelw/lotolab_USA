@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:46:57.340Z",
+  "updated_at": "2026-12-31T09:33:40.463Z",
   "games": {
     "mega_millions": {
       "ultimo": "2026-12-29",
@@ -13,55 +13,55 @@
       }
     },
     "powerball": {
-      "ultimo": "2026-12-28",
+      "ultimo": "2026-12-30",
       "sorteios": 600,
       "erro": null,
       "completo": {
-        "total": 1452,
+        "total": 1453,
         "desde": "2015-10-07",
         "cheio": true,
         "aviso": null
       }
     },
     "millionaire_for_life": {
-      "ultimo": "2026-12-29",
-      "sorteios": 311,
+      "ultimo": "2026-12-30",
+      "sorteios": 312,
       "erro": null,
       "completo": {
-        "total": 311,
+        "total": 312,
         "desde": "2026-02-22",
         "cheio": true,
         "aviso": null
       }
     },
     "take5": {
-      "ultimo": "2026-12-29",
+      "ultimo": "2026-12-30",
       "sorteios": 600,
       "erro": null,
       "completo": {
-        "total": 12818,
+        "total": 12820,
         "desde": "1992-01-17",
         "cheio": true,
         "aviso": null
       }
     },
     "ny_lotto": {
-      "ultimo": "2026-12-26",
+      "ultimo": "2026-12-30",
       "sorteios": 600,
       "erro": null,
       "completo": {
-        "total": 2639,
+        "total": 2640,
         "desde": "2001-09-12",
         "cheio": true,
         "aviso": null
       }
     },
     "pick_10": {
-      "ultimo": "2026-12-29",
+      "ultimo": "2026-12-30",
       "sorteios": 600,
       "erro": null,
       "completo": {
-        "total": 14551,
+        "total": 14552,
         "desde": "1987-01-12",
         "cheio": true,
         "aviso": null
@@ -90,33 +90,33 @@
       }
     },
     "lotto_america": {
-      "ultimo": "2026-12-28",
-      "sorteios": 155,
+      "ultimo": "2026-12-30",
+      "sorteios": 156,
       "erro": null,
       "completo": {
-        "total": 696,
+        "total": 697,
         "desde": "2022-07-20",
         "cheio": true,
         "aviso": null
       }
     },
     "ca_superlotto": {
-      "ultimo": "2026-12-26",
-      "sorteios": 107,
+      "ultimo": "2026-12-30",
+      "sorteios": 108,
       "erro": null,
       "completo": {
-        "total": 107,
+        "total": 108,
         "desde": "2025-12-20",
         "cheio": true,
         "aviso": null
       }
     },
     "ca_fantasy5": {
-      "ultimo": "2026-12-29",
-      "sorteios": 188,
+      "ultimo": "2026-12-30",
+      "sorteios": 189,
       "erro": null,
       "completo": {
-        "total": 188,
+        "total": 189,
         "desde": "2026-06-25",
         "cheio": true,
         "aviso": null
@@ -124,32 +124,32 @@
     },
     "ca_daily3": {
       "ultimo": "2026-12-30",
-      "sorteios": 375,
+      "sorteios": 376,
       "erro": null,
       "completo": {
-        "total": 375,
+        "total": 376,
         "desde": "2026-06-26",
         "cheio": true,
         "aviso": null
       }
     },
     "ca_daily4": {
-      "ultimo": "2026-12-29",
-      "sorteios": 188,
+      "ultimo": "2026-12-30",
+      "sorteios": 189,
       "erro": null,
       "completo": {
-        "total": 188,
+        "total": 189,
         "desde": "2026-06-25",
         "cheio": true,
         "aviso": null
       }
     },
     "tx_lotto": {
-      "ultimo": "2026-12-28",
+      "ultimo": "2026-12-30",
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 2438,
+        "total": 2439,
         "desde": "2006-04-26",
         "cheio": true,
         "aviso": null
@@ -167,22 +167,22 @@
       }
     },
     "tx_cash5": {
-      "ultimo": "2026-12-29",
+      "ultimo": "2026-12-30",
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 2588,
+        "total": 2589,
         "desde": "2018-09-24",
         "cheio": true,
         "aviso": null
       }
     },
     "ma_megabucks": {
-      "ultimo": "2026-12-28",
-      "sorteios": 469,
+      "ultimo": "2026-12-30",
+      "sorteios": 470,
       "erro": null,
       "completo": {
-        "total": 469,
+        "total": 470,
         "desde": "2024-01-01",
         "cheio": true,
         "aviso": null
@@ -193,7 +193,7 @@
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 6146,
+        "total": 6147,
         "desde": "2011-07-17",
         "cheio": true,
         "aviso": null
@@ -211,11 +211,11 @@
       }
     },
     "nj_cash5": {
-      "ultimo": "2026-12-29",
+      "ultimo": "2026-12-30",
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 2127,
+        "total": 2128,
         "desde": "2021-02-26",
         "cheio": true,
         "aviso": null
@@ -226,7 +226,7 @@
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 8011,
+        "total": 8012,
         "desde": "2016-01-01",
         "cheio": true,
         "aviso": null
@@ -237,7 +237,7 @@
       "sorteios": 1000,
       "erro": null,
       "completo": {
-        "total": 8011,
+        "total": 8012,
         "desde": "2016-01-01",
         "cheio": true,
         "aviso": null
