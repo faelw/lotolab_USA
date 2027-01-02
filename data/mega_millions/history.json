@@ -1,5 +1,10 @@
 [
   {
+    "draw_date": "2027-01-01T00:00:00.000",
+    "winning_numbers": "15 17 21 41 69",
+    "mega_ball": "04"
+  },
+  {
     "draw_date": "2026-12-29T00:00:00.000",
     "winning_numbers": "02 08 28 52 55",
     "mega_ball": "05"
@@ -3411,11 +3416,5 @@
     "winning_numbers": "01 19 20 32 42",
     "mega_ball": "17",
     "multiplier": "03"
-  },
-  {
-    "draw_date": "2021-04-02T00:00:00.000",
-    "winning_numbers": "10 42 48 53 62",
-    "mega_ball": "19",
-    "multiplier": "02"
   }
 ]
